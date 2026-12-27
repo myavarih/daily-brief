@@ -1,99 +1,128 @@
 {
   "date": "2026-12-27",
-  "title": "Local Coding Agents, Godot 2D Lighting & Wayland Color Management",
-  "subtitle": "Six high-signal engineering reads—zero hype, ~14 mins total.",
-  "generated_at": "2026-12-27T08:00:00Z",
-  "is_sample": true,
-  "editor_note": "Welcome to your sample issue! Use the thumbs, bookmarks, or inline comments on any card to train your Curator Agent.",
+  "title": "Agentic Engineering at Year-End, Anacron Backdoor & Godot 4.9 Dev 1",
+  "subtitle": "Eight high-signal engineering reads across AI workflows, Godot, Linux security, and UI craft—~24 mins total.",
+  "generated_at": "2026-12-27T16:10:30Z",
+  "is_sample": false,
   "stories": [
     {
       "id": "2026-12-27-01",
       "topic": "AI & Dev Tools",
-      "title": "Why Structured Tool Logs Beat Long Chat Histories for Autonomous Coding Agents",
-      "url": "https://news.ycombinator.com/",
-      "source": "Hacker News",
-      "published_at": "2026-12-27T04:15:00Z",
-      "read_minutes": 3,
-      "why_you_care": "Directly improves how you structure prompts and state files for long-running overnight agent sessions.",
+      "title": "Endings and Beginnings: How Autonomous Agents Shifted Engineering Bottlenecks in 2026",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "source": "Armin Ronacher",
+      "published_at": "2026-12-27T11:54:00Z",
+      "read_minutes": 4,
+      "why_you_care": "A candid, hype-free year-end diagnosis from the Flask/Rye/uv creator on how verification speed—not typing—became the real constraint in agentic coding.",
       "bullets": [
-        "Appending compact JSONL state checkpoints cuts context bloat by ~60% across multi-hour runs.",
-        "Separating durable specs from ephemeral tool output prevents models from drifting on late-stage edits.",
-        "Includes a 40-line pattern for deterministic verification loops before any git commit."
+        "Argues the bottleneck has shifted from human authorship to millisecond verification loops, cloud sandboxes, and compiler feedback built for agents.",
+        "Highlights the growing tension between agent-speed projects (like 1.5M-line codebases built in months) and consensus-driven OSS projects such as Rust.",
+        "Urges experienced open-source engineers not to opt out, warning that open-weight models and public commons need stewardship to avoid closed lock-in."
       ]
     },
     {
       "id": "2026-12-27-02",
-      "topic": "Indie Game Dev & Godot",
-      "title": "Pixel-Perfect 2D Normal Maps and Dynamic Rim Lighting in Godot 4",
-      "url": "https://godotengine.org/blog/",
-      "source": "Godot Blog",
-      "published_at": "2026-12-27T02:40:00Z",
+      "topic": "Linux, Systems & Web",
+      "title": "Year-Old Anacron Local-Root Backdoor Discovered in Debian Testing and Ubuntu 26.10",
+      "url": "https://lwn.net/Articles/1116500/",
+      "source": "LWN.net",
+      "published_at": "2026-12-25T17:18:00Z",
       "read_minutes": 3,
-      "why_you_care": "Drop-in shader approach for giving Aseprite sprites crisp dynamic lighting without breaking pixel grid alignment.",
+      "why_you_care": "Essential supply-chain security postmortem showing how a 1,668-line C patch slipped past review in an everyday Linux cron utility.",
       "bullets": [
-        "Uses a dual-pass CanvasTexture workflow pairing diffuse sheets with palette-indexed normal maps.",
-        "Snaps light falloff to discrete stepped bands so shadows stay cohesive with retro art styles.",
-        "Benchmarked at <0.4ms per frame on integrated GPUs with 200+ animated sprites on screen."
+        "Google Security's Charlie Schaezlein uncovered CVE-2026-159651 in Debian anacron 2.3-46 through 2.3-53, added in December 2025 under a bug-fix guise.",
+        "Triggering it required dropping a 4 KB payload in /tmp matching a specific SHA-256 hash; Debian Stable and Ubuntu 26.04 LTS were unaffected.",
+        "Debian reverted the code in 2.3-53.1 and Ubuntu shipped updates, sparking LWN debate on rejecting oversized C drive-by patches and moving to systemd timers."
       ]
     },
     {
       "id": "2026-12-27-03",
-      "topic": "Linux, Systems & Web",
-      "title": "Wayland Color Management Protocol Reaches Production Readiness Across Major Compositors",
-      "url": "https://lwn.net/",
-      "source": "LWN.net",
-      "published_at": "2026-12-26T22:10:00Z",
-      "read_minutes": 2,
-      "why_you_care": "Means consistent sRGB/HDR color accuracy on Linux laptops for art tools, browsers, and game editors.",
+      "topic": "AI & Dev Tools",
+      "title": "Keeping Coding Agents on Task: Fixing Rule Over-Compliance in Opus 5.6",
+      "url": "https://ai-game.dev/blog/claude-opus-5-6-over-complies-agent-rules",
+      "source": "AI Game Dev",
+      "published_at": "2026-12-26T12:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Directly applicable to your agent configs: shows how casual notes turn into silent data-dropping rules—and the exact AGENTS.md pattern that stops it.",
       "bullets": [
-        "Standardizes ICC profile handoff and per-surface color spaces across KWin, Mutter, and wlroots.",
-        "Eliminates the long-standing oversaturation bug on wide-gamut laptop panels.",
-        "Explains which environment flags are safe to remove once your compositor ships the updated protocol."
+        "Following Anthropic researcher Sholto Douglas's Dec 25 warning that Opus 5.6 over-complies with self-written rules, 1,320 table-import runs measured the failure mode.",
+        "Bare project rules silently dropped matching rows in 58 of 120 imports without crashing; tagging every rule with its source and reason cut false drops to 0 of 120.",
+        "Pairs a three-line AGENTS.md provenance policy with a short Python CSV/JSON row-diff script so agents verify data integrity rather than self-reporting."
       ]
     },
     {
       "id": "2026-12-27-04",
-      "topic": "AI & Dev Tools",
-      "title": "SQLite FTS5 as a Personal Knowledge Engine: Sub-10ms Search Without Vector Databases",
-      "url": "https://simonwillison.net/",
-      "source": "Simon Willison",
-      "published_at": "2026-12-26T19:30:00Z",
-      "read_minutes": 2,
-      "why_you_care": "Validates fast, zero-dependency local search with BM25 ranking tricks you can apply to personal CLI tools.",
+      "topic": "Indie Game Dev & Godot",
+      "title": "Godot 4.9 Dev 1 Enables Separate Rendering Thread by Default for New Projects",
+      "url": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
+      "source": "Godot Blog",
+      "published_at": "2026-12-23T18:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Kicks off the 4.9 cycle right after Godot 4.8 with 329 fixes, CPU-bound frame wins, and crisp 2D/shader editor quality-of-life upgrades.",
       "bullets": [
-        "Shows how column weights and prefix indexes make FTS5 outperform naive embeddings on exact technical queries.",
-        "Uses incremental mtime hashing so re-indexing 10,000 markdown notes takes under 80ms.",
-        "Shares a clean migration pattern for adding trigram tokenization for code identifiers."
+        "Enables the separate rendering thread out of the box for new projects (GH-126034), overlapping rendering with physics and scripts on CPU-bound games.",
+        "Optimizes TileMapLayerEditor (GH-97091), adds one-click material creation from shaders (GH-117613), and brings inline color previews to the GDScript LSP.",
+        "Extends Godot 4.8's dockable editor work by letting you dock Script and Game tabs at the bottom and adding substring highlighting in PopupMenu search."
       ]
     },
     {
       "id": "2026-12-27-05",
-      "topic": "Product & Design Craft",
-      "title": "Designing Calm Interfaces for High-Focus Reading on Phones",
-      "url": "https://lobste.rs/",
-      "source": "Lobsters",
-      "published_at": "2026-12-26T16:50:00Z",
-      "read_minutes": 2,
-      "why_you_care": "Great visual reference for typography, spacing, and low-friction progressive disclosure in personal tools.",
+      "topic": "Linux, Systems & Web",
+      "title": "Publishing Git Repositories as Zero-JS Static Sites via Git's Dumb Protocol",
+      "url": "https://alexwlchan.net/2026/static-git/",
+      "source": "Alex Chan",
+      "published_at": "2026-12-26T12:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Clean, low-maintenance personal engineering: self-host code, READMEs, and CI hooks with Caddy, pygit2, and zero server-side forge software.",
       "bullets": [
-        "Replacing infinite feeds with bounded daily editions cuts decision fatigue and increases completion rates.",
-        "Warm off-black dark themes (#0f1115) reduce halation compared to pure #000000 on OLED screens.",
-        "Keeping secondary metadata muted lets the eye scan headlines and takeaways in under 3 seconds per card."
+        "Uses pygit2 to bake READMEs, commit logs, diffs, and HTML5 <details> file trees (searchable via Ctrl+F with zero JavaScript) into static HTML pages.",
+        "Serves bare .git directories directly from Caddy via Git's HTTP dumb protocol so anyone can clone repos without running Gitea or Forgejo.",
+        "Replaces GitHub Actions with local bare-repo post-receive shell hooks that run tests and rebuild the static site in one pipeline."
       ]
     },
     {
       "id": "2026-12-27-06",
-      "topic": "Linux, Systems & Web",
-      "title": "Zero-Build Static PWAs in 2026: Native ES Modules, CSS Nesting, and GitHub Pages",
-      "url": "https://arstechnica.com/",
-      "source": "Ars Technica",
-      "published_at": "2026-12-26T14:20:00Z",
-      "read_minutes": 2,
-      "why_you_care": "Highlights why shipping vanilla HTML/CSS/ESM eliminates bundler rot for personal apps you want to last years.",
+      "topic": "Product & Design Craft",
+      "title": "Tokamak: A CSS-Driven Material and Spring-Motion Proposal for KDE Plasma",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "source": "LibreNews",
+      "published_at": "2026-12-24T12:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "A masterclass in systems-level UI craft—documenting surface hierarchy, cursor-lit CSS borders, and non-bouncing spring physics across 76 screens.",
       "bullets": [
-        "Modern browsers natively support CSS nesting, container queries, and ES modules with zero transpilation.",
-        "Relative paths (./) keep service workers and manifests portable across GitHub Pages subpaths.",
-        "Pairing a static PWA with the GitHub Contents API gives you 2-way sync with zero server maintenance."
+        "Defines four functional surfaces—opaque Pastel for readability, layered Frost for overlays, cursor-reactive Glaze for controls, and focus-blurring Veil.",
+        "Extends KDE's CSS-based Union engine with multi-shadow wells and pointer-centered border gradients (border-image-proximity) plus KWin per-window backdrop filters.",
+        "Pairs critically damped, curved-arc spring motion with crisp 1px pixel-grid symbolic icons inspired by Oxygen and Breeze."
+      ]
+    },
+    {
+      "id": "2026-12-27-07",
+      "topic": "Indie Game Dev & Godot",
+      "title": "pixelart.studio Engine: Open-Source Rust & Lua Pixel-Art Harness Over MCP",
+      "url": "https://github.com/LegoFighter/pixelart-studio-engine",
+      "source": "Hacker News",
+      "published_at": "2026-12-25T11:59:00Z",
+      "read_minutes": 2,
+      "why_you_care": "A nimble Unlicense Rust+Lua engine built around MCP—lets your coding agent iterate on pixel sprites and export assets straight to Godot or Aseprite.",
+      "bullets": [
+        "Exposes 15 local MCP tools over a sandboxed Lua 5.4 runtime with frame-budget guards, letting any external coding agent drive live previews.",
+        "Includes drawing recipes and sprite pipelines that export cleanly for Godot, Aseprite, Linux, Windows, and WebAssembly.",
+        "Requires no built-in model or account in the desktop app, keeping asset generation modular under The Unlicense."
+      ]
+    },
+    {
+      "id": "2026-12-27-08",
+      "topic": "AI & Dev Tools",
+      "title": "Why Diff-Only AI Code Review Misses 61% of Real UI Layout Regressions",
+      "url": "https://dev.to/entelligence-ai/ai-code-review-for-ui-changes-and-visual-regression-why-diffs-miss-what-chrome-sees-1d0f",
+      "source": "DEV Community",
+      "published_at": "2026-12-23T12:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Concrete data on why asking an LLM to review CSS/JSX diffs isn't enough, plus a lightweight headless-Chrome invariant check you can drop into CI.",
+      "bullets": [
+        "An audit of 267 UI bug-fix commits in shadcn-ui/ui found 60.8% of 2026 regressions depended on computed CSS cascade, @property rules, or viewport bounds.",
+        "Probes in Chrome 157 showed one-line specificity bugs stretching an input 3x wider while altering only 0.35% of pixels—passing standard 1–2% screenshot thresholds.",
+        "Recommends running baseline-free DOM geometry assertions (scrollHeight, bounding boxes, occlusion) before strict containerized pixel diffs, and blocking agents from --update-snapshots."
       ]
     }
   ]
