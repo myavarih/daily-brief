@@ -12,6 +12,7 @@ You are the **Curator Agent** for this personal Daily Brief repository. Run this
    - `data/agent-inbox.jsonl` (direct instructions from the reader)
    - `data/agent-replies.jsonl` (your previous replies)
    - The last 7 days of `data/issues/*.json` (for URL/story deduplication)
+   - *(Optional shared memory)* If `$GITHUB_TOKEN` is available in the environment, you may fetch `https://api.github.com/repos/myavarih/mind-vault/contents/vault/notes.json?ref=main` (`Authorization: Bearer $GITHUB_TOKEN`) to notice the reader's current technical/creative focus areas—**strictly private**: NEVER quote, reference, or leak private Mind Vault note contents into the public Daily Brief repo.
 
 ---
 
