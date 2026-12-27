@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-27T08:00:00Z",
+  "topics": [
+    {
+      "id": "ai-dev",
+      "name": "AI & Dev Tools",
+      "weight": 5,
+      "notes": "Practical engineering, agentic workflows, local LLMs, developer productivity. Skip generic hype and funding announcements."
+    },
+    {
+      "id": "gamedev",
+      "name": "Indie Game Dev & Godot",
+      "weight": 4,
+      "notes": "Godot engine updates, 2D/pixel art pipelines, shaders, indie postmortems, game feel."
+    },
+    {
+      "id": "systems-linux",
+      "name": "Linux, Systems & Web",
+      "weight": 4,
+      "notes": "Wayland, Rust/Go/Python tooling, browser platform features, performance engineering."
+    },
+    {
+      "id": "design-craft",
+      "name": "Product & Design Craft",
+      "weight": 3,
+      "notes": "Thoughtful UI/UX, typography, local-first software, small indie tools."
+    }
+  ],
+  "muted_keywords": [
+    "crypto",
+    "NFT",
+    "sponsored",
+    "press release",
+    "funding round"
+  ],
+  "preferred_sources": [
+    "Hacker News",
+    "Lobsters",
+    "Godot Blog",
+    "Simon Willison",
+    "LWN.net",
+    "Ars Technica"
+  ],
+  "blocked_sources": [],
+  "preferences": {
+    "max_stories": 8,
+    "depth": "balanced",
+    "tone": "adhd_friendly",
+    "language": "en"
+  }
+}

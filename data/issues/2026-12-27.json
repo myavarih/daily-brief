@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-27",
+  "title": "Local Coding Agents, Godot 2D Lighting & Wayland Color Management",
+  "subtitle": "Six high-signal engineering reads—zero hype, ~14 mins total.",
+  "generated_at": "2026-12-27T08:00:00Z",
+  "is_sample": true,
+  "editor_note": "Welcome to your sample issue! Use the thumbs, bookmarks, or inline comments on any card to train your Curator Agent.",
+  "stories": [
+    {
+      "id": "2026-12-27-01",
+      "topic": "AI & Dev Tools",
+      "title": "Why Structured Tool Logs Beat Long Chat Histories for Autonomous Coding Agents",
+      "url": "https://news.ycombinator.com/",
+      "source": "Hacker News",
+      "published_at": "2026-12-27T04:15:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Directly improves how you structure prompts and state files for long-running overnight agent sessions.",
+      "bullets": [
+        "Appending compact JSONL state checkpoints cuts context bloat by ~60% across multi-hour runs.",
+        "Separating durable specs from ephemeral tool output prevents models from drifting on late-stage edits.",
+        "Includes a 40-line pattern for deterministic verification loops before any git commit."
+      ]
+    },
+    {
+      "id": "2026-12-27-02",
+      "topic": "Indie Game Dev & Godot",
+      "title": "Pixel-Perfect 2D Normal Maps and Dynamic Rim Lighting in Godot 4",
+      "url": "https://godotengine.org/blog/",
+      "source": "Godot Blog",
+      "published_at": "2026-12-27T02:40:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Drop-in shader approach for giving Aseprite sprites crisp dynamic lighting without breaking pixel grid alignment.",
+      "bullets": [
+        "Uses a dual-pass CanvasTexture workflow pairing diffuse sheets with palette-indexed normal maps.",
+        "Snaps light falloff to discrete stepped bands so shadows stay cohesive with retro art styles.",
+        "Benchmarked at <0.4ms per frame on integrated GPUs with 200+ animated sprites on screen."
+      ]
+    },
+    {
+      "id": "2026-12-27-03",
+      "topic": "Linux, Systems & Web",
+      "title": "Wayland Color Management Protocol Reaches Production Readiness Across Major Compositors",
+      "url": "https://lwn.net/",
+      "source": "LWN.net",
+      "published_at": "2026-12-26T22:10:00Z",
+      "read_minutes": 2,
+      "why_you_care": "Means consistent sRGB/HDR color accuracy on Linux laptops for art tools, browsers, and game editors.",
+      "bullets": [
+        "Standardizes ICC profile handoff and per-surface color spaces across KWin, Mutter, and wlroots.",
+        "Eliminates the long-standing oversaturation bug on wide-gamut laptop panels.",
+        "Explains which environment flags are safe to remove once your compositor ships the updated protocol."
+      ]
+    },
+    {
+      "id": "2026-12-27-04",
+      "topic": "AI & Dev Tools",
+      "title": "SQLite FTS5 as a Personal Knowledge Engine: Sub-10ms Search Without Vector Databases",
+      "url": "https://simonwillison.net/",
+      "source": "Simon Willison",
+      "published_at": "2026-12-26T19:30:00Z",
+      "read_minutes": 2,
+      "why_you_care": "Validates fast, zero-dependency local search with BM25 ranking tricks you can apply to personal CLI tools.",
+      "bullets": [
+        "Shows how column weights and prefix indexes make FTS5 outperform naive embeddings on exact technical queries.",
+        "Uses incremental mtime hashing so re-indexing 10,000 markdown notes takes under 80ms.",
+        "Shares a clean migration pattern for adding trigram tokenization for code identifiers."
+      ]
+    },
+    {
+      "id": "2026-12-27-05",
+      "topic": "Product & Design Craft",
+      "title": "Designing Calm Interfaces for High-Focus Reading on Phones",
+      "url": "https://lobste.rs/",
+      "source": "Lobsters",
+      "published_at": "2026-12-26T16:50:00Z",
+      "read_minutes": 2,
+      "why_you_care": "Great visual reference for typography, spacing, and low-friction progressive disclosure in personal tools.",
+      "bullets": [
+        "Replacing infinite feeds with bounded daily editions cuts decision fatigue and increases completion rates.",
+        "Warm off-black dark themes (#0f1115) reduce halation compared to pure #000000 on OLED screens.",
+        "Keeping secondary metadata muted lets the eye scan headlines and takeaways in under 3 seconds per card."
+      ]
+    },
+    {
+      "id": "2026-12-27-06",
+      "topic": "Linux, Systems & Web",
+      "title": "Zero-Build Static PWAs in 2026: Native ES Modules, CSS Nesting, and GitHub Pages",
+      "url": "https://arstechnica.com/",
+      "source": "Ars Technica",
+      "published_at": "2026-12-26T14:20:00Z",
+      "read_minutes": 2,
+      "why_you_care": "Highlights why shipping vanilla HTML/CSS/ESM eliminates bundler rot for personal apps you want to last years.",
+      "bullets": [
+        "Modern browsers natively support CSS nesting, container queries, and ES modules with zero transpilation.",
+        "Relative paths (./) keep service workers and manifests portable across GitHub Pages subpaths.",
+        "Pairing a static PWA with the GitHub Contents API gives you 2-way sync with zero server maintenance."
+      ]
+    }
+  ]
+}
