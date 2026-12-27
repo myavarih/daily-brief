@@ -62,8 +62,32 @@ function updateNavAndBadges() {
     }
   });
 
-  // Unread badge
   const issue = store.getCurrentIssue();
+
+  // Top colophon date (broadsheet utility strip)
+  const colophonDate = document.getElementById('colophon-date');
+  if (colophonDate) {
+    if (issue?.date) {
+      try {
+        const d = new Date(`${issue.date}T12:00:00Z`);
+        colophonDate.textContent = new Intl.DateTimeFormat('en-US', {
+          weekday: 'long',
+          month: 'long',
+          day: 'numeric',
+          year: 'numeric',
+          timeZone: 'UTC',
+        })
+          .format(d)
+          .toUpperCase();
+      } catch {
+        colophonDate.textContent = issue.date;
+      }
+    } else {
+      colophonDate.textContent = 'PERSONAL DISPATCH';
+    }
+  }
+
+  // Unread badge
   const unreadCount = issue
     ? (issue.stories || []).filter((s) => !state.readIds.has(s.id)).length
     : 0;
@@ -140,6 +164,8 @@ function render() {
   // Preserve search focus if typing in saved search
   const activeId = document.activeElement?.id;
   const selStart = document.activeElement?.selectionStart;
+
+  contentEl.dataset.route = state.route;
 
   if (state.route === 'today') {
     contentEl.innerHTML = renderToday(store);

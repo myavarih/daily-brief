@@ -144,6 +144,7 @@ export function renderToday(store) {
     ),
   ].join('');
 
+  const allowLead = state.selectedTopic === 'all' && !state.unreadOnly;
   const storiesHtml =
     filtered.length === 0
       ? `
@@ -152,8 +153,8 @@ export function renderToday(store) {
         <p>${state.unreadOnly ? 'Every story in this filter has been read. Switch off “Unread only” to revisit.' : 'Try another topic filter above.'}</p>
       </div>
       `
-      : `<div class="story-stream">${filtered
-          .map((story, idx) => renderStoryEntry(store, story, issue.date, idx, state.selectedTopic === 'all' && !state.unreadOnly))
+      : `<div class="story-stream is-broadsheet ${allowLead ? 'has-lead' : ''}">${filtered
+          .map((story, idx) => renderStoryEntry(store, story, issue.date, idx, allowLead))
           .join('')}</div>`;
 
   return `
@@ -245,8 +246,11 @@ function renderStoryEntry(store, story, issueDate, index, allowLead) {
   return `
     <article class="story-entry ${isLead ? 'is-lead' : ''} ${isRead ? 'is-read' : ''}" data-story-id="${esc(story.id)}" style="--i: ${index}">
       <div class="story-meta">
-        <span class="story-num ${isLead ? 'is-lead-num' : ''}">${numLabel}</span>
-        ${isLead ? '<span class="lead-kicker">Lead Story</span>' : ''}
+        ${
+          isLead
+            ? `<span class="lead-kicker">${numLabel} · LEAD STORY</span>`
+            : `<span class="story-num">${numLabel}</span>`
+        }
         <span class="topic-label">${esc(story.topic || 'General')}</span>
         <span class="meta-dot">/</span>
         <span>${esc(story.source || 'Web')}</span>
