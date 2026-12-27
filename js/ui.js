@@ -481,7 +481,7 @@ export function renderAgent(store) {
       <div class="chip-row">${chipsHtml}</div>
       <textarea class="textarea" id="agent-msg-input" name="text" placeholder="Tell your agent what to add, drop, or dig deeper into…" required></textarea>
       <div class="compose-actions">
-        <span class="field-hint">${isSynced ? 'Commits to data/agent-inbox.jsonl when synced.' : 'Saved locally — connect GitHub Sync in Config to push to your repo.'}</span>
+        <span class="field-hint">${isSynced ? 'Commits to data/agent-inbox.jsonl when synced.' : 'Saved locally — configure 2-Way Sync in Config to push to your repo.'}</span>
         <button class="btn btn-primary" type="submit">Send note</button>
       </div>
     </form>
@@ -545,6 +545,14 @@ export function renderConfig(store) {
     </div>
   `;
 
+  const syncMode = sync.mode === 'pat' ? 'pat' : 'worker';
+  let workerHost = sync.workerUrl || '';
+  try {
+    if (sync.workerUrl) workerHost = new URL(sync.workerUrl).host;
+  } catch {
+    // Keep raw value if not yet a valid URL
+  }
+
   const statusClass =
     state.syncStatus.state === 'synced'
       ? 'is-ok'
@@ -555,10 +563,50 @@ export function renderConfig(store) {
   const statusText = state.syncStatus.message
     ? state.syncStatus.message
     : store.isSyncConfigured()
-    ? pending > 0
+    ? syncMode === 'worker'
+      ? pending > 0
+        ? `${pending} local change(s) ready to sync via ${workerHost}.`
+        : `Connected via Worker (${workerHost}). All changes synced.`
+      : pending > 0
       ? `${pending} local change(s) ready to sync to ${sync.repo}.`
       : `Connected to ${sync.repo} (${sync.branch}). All changes synced.`
+    : syncMode === 'worker'
+    ? 'Not connected yet — edits are saved in your browser localStorage. Enter your Cloudflare Worker URL and passphrase below for 2-way sync.'
     : 'Not connected yet — edits are saved in your browser localStorage. Add a fine-grained PAT below for 2-way GitHub sync.';
+
+  const syncFieldsHtml =
+    syncMode === 'worker'
+      ? `
+      <div class="form-grid">
+        <div>
+          <label class="field-label" for="sync-worker-url">Worker URL</label>
+          <input class="input" id="sync-worker-url" type="url" value="${esc(sync.workerUrl || '')}" placeholder="https://daily-brief-sync.<subdomain>.workers.dev" autocomplete="off" data-sync-field="workerUrl" />
+        </div>
+        <div>
+          <label class="field-label" for="sync-passcode">Passphrase</label>
+          <input class="input" id="sync-passcode" type="password" value="${esc(sync.passcode || '')}" placeholder="Your APP_PASSCODE secret" autocomplete="off" data-sync-field="passcode" />
+        </div>
+      </div>
+      <p class="field-hint">Your GitHub PAT stays strictly inside Cloudflare Secrets. Only the passphrase is stored in this browser’s <code>localStorage</code>.</p>
+      `
+      : `
+      <div class="form-grid">
+        <div>
+          <label class="field-label" for="sync-repo">Repository (owner/repo)</label>
+          <input class="input" id="sync-repo" type="text" value="${esc(sync.repo || '')}" placeholder="myavarih/daily-brief" data-sync-field="repo" />
+        </div>
+        <div>
+          <label class="field-label" for="sync-branch">Branch</label>
+          <input class="input" id="sync-branch" type="text" value="${esc(sync.branch || 'main')}" placeholder="main" data-sync-field="branch" />
+        </div>
+      </div>
+
+      <div style="margin-top: 14px;">
+        <label class="field-label" for="sync-token">Fine-grained Personal Access Token (Contents: Read &amp; Write)</label>
+        <input class="input" id="sync-token" type="password" value="${esc(sync.token || '')}" placeholder="github_pat_..." autocomplete="off" data-sync-field="token" />
+        <p class="field-hint">Scope the token to ONLY your <code>daily-brief</code> repo with <strong>Contents: Read and write</strong>.</p>
+      </div>
+      `;
 
   return `
     <header class="masthead">
@@ -637,34 +685,28 @@ export function renderConfig(store) {
       </div>
     </section>
 
-    <!-- GitHub Sync -->
+    <!-- 2-Way Sync -->
     <section class="config-section">
       <div class="config-section-head">
         <div>
-          <h2>GitHub 2-Way Sync</h2>
-          <p class="config-section-desc">Commits your profile, reactions, story notes, and agent messages directly to your repo via the GitHub Contents API. Your token stays strictly in this browser’s <code>localStorage</code>.</p>
+          <h2>2-Way Sync</h2>
+          <p class="config-section-desc">Commits your profile, reactions, story notes, and agent messages to your repo so your Curator Agent reads them on its next run.</p>
         </div>
       </div>
 
-      <div class="form-grid">
-        <div>
-          <label class="field-label" for="sync-repo">Repository (owner/repo)</label>
-          <input class="input" id="sync-repo" type="text" value="${esc(sync.repo || '')}" placeholder="username/daily-brief" data-sync-field="repo" />
-        </div>
-        <div>
-          <label class="field-label" for="sync-branch">Branch</label>
-          <input class="input" id="sync-branch" type="text" value="${esc(sync.branch || 'main')}" placeholder="main" data-sync-field="branch" />
-        </div>
+      <div class="mode-switch" role="group" aria-label="Sync mode">
+        <button class="mode-option ${syncMode === 'worker' ? 'is-active' : ''}" type="button" data-action="set-sync-mode" data-mode="worker">
+          Cloudflare Worker (No PAT on phone)
+        </button>
+        <button class="mode-option ${syncMode === 'pat' ? 'is-active' : ''}" type="button" data-action="set-sync-mode" data-mode="pat">
+          Direct GitHub PAT
+        </button>
       </div>
 
-      <div style="margin-top: 14px;">
-        <label class="field-label" for="sync-token">Fine-grained Personal Access Token (Contents: Read &amp; Write)</label>
-        <input class="input" id="sync-token" type="password" value="${esc(sync.token || '')}" placeholder="github_pat_..." autocomplete="off" data-sync-field="token" />
-        <p class="field-hint">Scope the token to ONLY your <code>daily-brief</code> repo with <strong>Contents: Read and write</strong>.</p>
-      </div>
+      ${syncFieldsHtml}
 
       <label class="toggle-row">
-        <span>Auto-sync changes to GitHub</span>
+        <span>Auto-sync changes</span>
         <input type="checkbox" ${sync.autoSync ? 'checked' : ''} data-sync-field="autoSync" />
       </label>
 

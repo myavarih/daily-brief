@@ -244,14 +244,24 @@ document.addEventListener('click', async (e) => {
     store.updateProfile((p) => {
       if (Array.isArray(p[field])) p[field].splice(idx, 1);
     });
+  } else if (action === 'set-sync-mode') {
+    const mode = actionEl.dataset.mode === 'pat' ? 'pat' : 'worker';
+    store.updateSyncConfig({ mode });
   } else if (action === 'test-github') {
     try {
       const info = await store.testGitHubConnection();
-      toast(`Connected to ${info.repo}@${info.branch} (${info.commitSha})`, 'ok');
+      const label =
+        info.mode === 'worker'
+          ? `Worker connected → ${info.repo}@${info.branch} (${info.commitSha})`
+          : `Connected to ${info.repo}@${info.branch} (${info.commitSha})`;
+      toast(label, 'ok');
       const banner = document.getElementById('sync-status-banner');
       if (banner) {
         banner.className = 'status-banner is-ok';
-        banner.textContent = `Connected to ${info.repo} (${info.branch} @ ${info.commitSha}).`;
+        banner.textContent =
+          info.mode === 'worker'
+            ? `Worker connected → ${info.repo} (${info.branch} @ ${info.commitSha}).`
+            : `Connected to ${info.repo} (${info.branch} @ ${info.commitSha}).`;
       }
     } catch (err) {
       toast(err.message, 'err');
@@ -372,7 +382,12 @@ document.addEventListener('input', (e) => {
   document.getElementById(id)?.addEventListener('click', async () => {
     if (!store.isSyncConfigured()) {
       navigate('config');
-      toast('Add your GitHub repo & PAT to enable 2-way sync');
+      const mode = store.state.syncConfig.mode === 'pat' ? 'pat' : 'worker';
+      toast(
+        mode === 'pat'
+          ? 'Add your GitHub repo & PAT to enable 2-way sync'
+          : 'Add your Worker URL & passphrase to enable 2-way sync'
+      );
       return;
     }
     try {

@@ -64,6 +64,32 @@ async function fetchText(relPath, fallback = '') {
   }
 }
 
+const DEFAULT_SYNC_CONFIG = {
+  mode: 'worker',
+  workerUrl: '',
+  passcode: '',
+  repo: 'myavarih/daily-brief',
+  branch: 'main',
+  token: '',
+  autoSync: true,
+};
+
+function hydrateSyncConfig() {
+  const saved = readLS('syncConfig', null);
+  if (!saved || typeof saved !== 'object') return { ...DEFAULT_SYNC_CONFIG };
+  const inferredMode =
+    saved.mode === 'worker' || saved.mode === 'pat'
+      ? saved.mode
+      : saved.token && String(saved.token).trim().length > 8
+        ? 'pat'
+        : 'worker';
+  return {
+    ...DEFAULT_SYNC_CONFIG,
+    ...saved,
+    mode: inferredMode,
+  };
+}
+
 export class Store {
   constructor() {
     this.listeners = new Set();
@@ -101,13 +127,8 @@ export class Store {
       editingCommentId: null,
       savedQuery: '',
 
-      // GitHub Sync config (PAT stays strictly in browser localStorage)
-      syncConfig: readLS('syncConfig', {
-        repo: '',
-        branch: 'main',
-        token: '',
-        autoSync: true,
-      }),
+      // 2-Way Sync config (Worker passphrase or PAT stays strictly in browser localStorage)
+      syncConfig: hydrateSyncConfig(),
       syncStatus: {
         state: 'idle', // idle | syncing | synced | error
         message: '',
@@ -233,8 +254,15 @@ export class Store {
   }
 
   isSyncConfigured() {
-    const { repo, token } = this.state.syncConfig;
-    return Boolean(parseRepo(repo) && token && token.trim().length > 8);
+    const cfg = this.state.syncConfig;
+    const mode = cfg.mode === 'pat' ? 'pat' : 'worker';
+    if (mode === 'pat') {
+      return Boolean(parseRepo(cfg.repo) && cfg.token && cfg.token.trim().length > 8);
+    }
+    return Boolean(
+      /^https?:\/\/.+/.test((cfg.workerUrl || '').trim()) &&
+        (cfg.passcode || '').trim().length >= 4
+    );
   }
 
   getPendingCount() {
@@ -427,7 +455,11 @@ export class Store {
   }
 
   updateSyncConfig(patch) {
+    const prevMode = this.state.syncConfig.mode;
     this.state.syncConfig = { ...this.state.syncConfig, ...patch };
+    if (patch.mode && patch.mode !== prevMode) {
+      this.state.syncStatus = { ...this.state.syncStatus, state: 'idle', message: '' };
+    }
     writeLS('syncConfig', this.state.syncConfig);
     this.emit();
   }
@@ -451,13 +483,23 @@ export class Store {
   }
 
   async syncNow({ silent = false } = {}) {
+    const syncConfig = this.state.syncConfig;
+    const mode = syncConfig.mode === 'pat' ? 'pat' : 'worker';
+
     if (!this.isSyncConfigured()) {
-      throw new Error('Configure your GitHub repo and fine-grained PAT in Config first.');
+      throw new Error(
+        mode === 'pat'
+          ? 'Configure your GitHub repo and fine-grained PAT in Config first.'
+          : 'Configure your Cloudflare Worker URL and passphrase in Config first.'
+      );
     }
     if (this.state.syncStatus.state === 'syncing') return;
 
-    const { repo, branch, token } = this.state.syncConfig;
-    this.state.syncStatus = { ...this.state.syncStatus, state: 'syncing', message: 'Syncing with GitHub…' };
+    this.state.syncStatus = {
+      ...this.state.syncStatus,
+      state: 'syncing',
+      message: mode === 'pat' ? 'Syncing with GitHub…' : 'Syncing via Worker…',
+    };
     this.emit();
 
     try {
@@ -467,9 +509,7 @@ export class Store {
       if (this.state.profileDirty && this.state.profileLocal) {
         const nextProfile = this.state.profileLocal;
         await upsertWithMerge({
-          repo,
-          branch,
-          token,
+          ...syncConfig,
           path: 'config/profile.json',
           message: 'chore(brief): update reader profile',
           mergeFn: () => JSON.stringify(nextProfile, null, 2) + '\n',
@@ -486,9 +526,7 @@ export class Store {
       const pendingFeedbackOps = { ...this.state.feedbackOps };
       if (Object.keys(pendingFeedbackOps).length > 0) {
         const res = await upsertWithMerge({
-          repo,
-          branch,
-          token,
+          ...syncConfig,
           path: 'data/feedback.jsonl',
           message: 'chore(brief): sync reader feedback',
           mergeFn: (remoteText) => {
@@ -515,9 +553,7 @@ export class Store {
       const pendingInbox = [...this.state.inboxLocal];
       if (pendingInbox.length > 0) {
         const res = await upsertWithMerge({
-          repo,
-          branch,
-          token,
+          ...syncConfig,
           path: 'data/agent-inbox.jsonl',
           message: 'chore(brief): send message to curator agent',
           mergeFn: (remoteText) => {

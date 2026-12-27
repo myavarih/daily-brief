@@ -1257,6 +1257,39 @@ button {
   accent-color: var(--accent);
 }
 
+.mode-switch {
+  display: inline-grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  padding: 4px;
+  margin-bottom: 16px;
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-xs);
+}
+
+.mode-option {
+  padding: 8px 12px;
+  border-radius: var(--radius-xs);
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  border: 1px solid transparent;
+  text-align: center;
+  transition: background var(--ease), color var(--ease), border-color var(--ease);
+}
+
+.mode-option:hover {
+  color: var(--text);
+}
+
+.mode-option.is-active {
+  background: var(--bg);
+  color: var(--text);
+  border-color: var(--accent-line);
+}
+
 .sync-actions {
   display: flex;
   flex-wrap: wrap;
@@ -1414,7 +1447,8 @@ button {
     font-size: 1.56rem;
   }
 
-  .form-grid {
+  .form-grid,
+  .mode-switch {
     grid-template-columns: 1fr;
   }
 
