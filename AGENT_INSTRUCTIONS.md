@@ -75,10 +75,10 @@ You are the **Curator Agent** for this personal Daily Brief repository. Run this
    ```bash
    python3 scripts/validate_digest.py
    ```
-2. Commit and push cleanly to `main` (if `git push origin main` returns HTTP 403 and `GITHUB_TOKEN` is set in the environment—including via Antigravity Network Secrets with Bearer auth—push with `http.extraHeader` without logging the token):
+2. Commit and push cleanly to `main` (if `git push origin main` returns HTTP 403—because Antigravity Network Secrets use `Authorization: Bearer` which GitHub's REST API accepts—fall back to `scripts/publish_via_api.py`):
    ```bash
    git add config/profile.json data/
    git commit -m "chore(brief): publish YYYY-MM-DD edition"
-   git push origin main || (test -n "${GITHUB_TOKEN:-}" && git -c http.extraHeader="Authorization: Bearer ${GITHUB_TOKEN}" push https://github.com/myavarih/daily-brief.git main)
+   git push origin main || python3 scripts/publish_via_api.py
    ```
 GitHub Pages will automatically serve the new edition within ~30 seconds.
