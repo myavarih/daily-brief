@@ -1,128 +1,128 @@
 {
   "date": "2026-12-27",
-  "title": "Agentic Engineering at Year-End, Anacron Backdoor & Godot 4.9 Dev 1",
-  "subtitle": "Eight high-signal engineering reads across AI workflows, Godot, Linux security, and UI craft—~24 mins total.",
-  "generated_at": "2026-12-27T16:10:30Z",
+  "title": "Laptop-Sized Open Models, 41x Faster C++ & a Font That Runs Lua",
+  "subtitle": "Evening refresh: eight brand-new, deduplicated engineering reads across local AI, compilers, Wayland, gamedev, and typography—~25 mins total.",
+  "generated_at": "2026-12-27T16:54:52Z",
   "is_sample": false,
   "stories": [
     {
       "id": "2026-12-27-01",
       "topic": "AI & Dev Tools",
-      "title": "Endings and Beginnings: How Autonomous Agents Shifted Engineering Bottlenecks in 2026",
-      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
-      "source": "Armin Ronacher",
-      "published_at": "2026-12-27T11:54:00Z",
+      "title": "Laptop-Sized Open Models Now Trail Frontier AI by About 11 Months",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Epoch AI",
+      "published_at": "2026-12-22T12:00:00Z",
       "read_minutes": 4,
-      "why_you_care": "A candid, hype-free year-end diagnosis from the Flask/Rye/uv creator on how verification speed—not typing—became the real constraint in agentic coding.",
+      "why_you_care": "Published Dec 22 and #2 on Hacker News Dec 26 (1,129 pts): hard numbers on running practical coding agents locally on a 48 GB laptop instead of paying per token.",
       "bullets": [
-        "Argues the bottleneck has shifted from human authorship to millisecond verification loops, cloud sandboxes, and compiler feedback built for agents.",
-        "Highlights the growing tension between agent-speed projects (like 1.5M-line codebases built in months) and consensus-driven OSS projects such as Rust.",
-        "Urges experienced open-source engineers not to opt out, warning that open-weight models and public commons need stewardship to avoid closed lock-in."
+        "Open-weight models under 40B parameters match frontier capability on the Epoch Capabilities Index (ECI) an average of 11.2 months later (90% CI: 9.8–12.2 mo), though the trend gap widened from 6.3 mo (Jan 2024) to 16.2 mo (Dec 2026).",
+        "Meta's Muse Glimmer 1.5 (30B, Dec 18) sets the <40B ECI record at 156.3, trailing by just 5.0–6.4 mo on FrontierCode 2.0 and Terminal-Bench 4.1—and Qwen4 35B-A3B lags 6.7 mo on CritPt v2—but offline recall (SimpleQA Verified) still lags 28.5 mo.",
+        "On a 48 GB M5 Pro MacBook Pro with 256K context in OhMyPi, Qwen4 35B QAT hit 157.4 tok/s (Splash), Inkling 2 Mini 71.9 tok/s (Splash), and Muse Glimmer 1.5 INT4 38.3 tok/s (muse-inference)."
       ]
     },
     {
       "id": "2026-12-27-02",
       "topic": "Linux, Systems & Web",
-      "title": "Year-Old Anacron Local-Root Backdoor Discovered in Debian Testing and Ubuntu 26.10",
-      "url": "https://lwn.net/Articles/1116500/",
-      "source": "LWN.net",
-      "published_at": "2026-12-25T17:18:00Z",
-      "read_minutes": 3,
-      "why_you_care": "Essential supply-chain security postmortem showing how a 1,668-line C patch slipped past review in an everyday Linux cron utility.",
+      "title": "FTLC Benchmarks: A Whole-Program C++ Compiler 41x Faster Than GCC 16",
+      "url": "https://lemire.me/blog/2026/12/26/a-c-compiler-that-is-40-times-faster-than-gcc/",
+      "source": "Daniel Lemire",
+      "published_at": "2026-12-26T16:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "Peak performance engineering: Daniel Lemire puts a brand-new C/C++ compiler through his SIMD libraries and tracks down a 20x regression in minutes.",
       "bullets": [
-        "Google Security's Charlie Schaezlein uncovered CVE-2026-159651 in Debian anacron 2.3-46 through 2.3-53, added in December 2025 under a bug-fix guise.",
-        "Triggering it required dropping a 4 KB payload in /tmp matching a specific SHA-256 hash; Debian Stable and Ubuntu 26.04 LTS were unaffected.",
-        "Debian reverted the code in 2.3-53.1 and Ubuntu shipped updates, sparking LWN debate on rejecting oversized C drive-by patches and moving to systemd timers."
+        "FTLC 0.4.24 stores source code inside .o files and performs whole-program -O3 codegen at link time; across 13 libraries on Emerald Rapids, single-core compile time dropped from 169 s (GCC 16.2) to 4.1 s—41x faster, and 19x faster than GCC -O0.",
+        "Compiling FTLC itself (~225K lines of C++ in one translation unit) fell from 483 s and 6.9 GB RAM on GCC 16 to 2.3 s and 2.9 GB across all cores (11.7 s single-core).",
+        "Generated code averaged 8% slower than GCC 16 (within 6% on most libraries); a 20x CRoaring outlier came from an SSE-vs-AVX transition stall, and early caveats remain (5/13 built unmodified, no shared libs, no ASan)."
       ]
     },
     {
       "id": "2026-12-27-03",
       "topic": "AI & Dev Tools",
-      "title": "Keeping Coding Agents on Task: Fixing Rule Over-Compliance in Opus 5.6",
-      "url": "https://ai-game.dev/blog/claude-opus-5-6-over-complies-agent-rules",
-      "source": "AI Game Dev",
-      "published_at": "2026-12-26T12:00:00Z",
+      "title": "SonicBoom v0.2.0 Ships Cross-Vendor Vulkan Inference in a 14.5 MiB Runtime",
+      "url": "https://github.com/hardenedlinux/SonicBoom",
+      "source": "GitHub (hardenedlinux)",
+      "published_at": "2026-12-26T20:50:00Z",
       "read_minutes": 3,
-      "why_you_care": "Directly applicable to your agent configs: shows how casual notes turn into silent data-dropping rules—and the exact AGENTS.md pattern that stops it.",
+      "why_you_care": "Zero Python, zero PyTorch, zero CUDA required: a tiny embeddable local-LLM runtime you can link via a stable C ABI on Linux Intel/AMD/NVIDIA GPUs.",
       "bullets": [
-        "Following Anthropic researcher Sholto Douglas's Dec 25 warning that Opus 5.6 over-complies with self-written rules, 1,320 table-import runs measured the failure mode.",
-        "Bare project rules silently dropped matching rows in 58 of 120 imports without crashing; tagging every rule with its source and reason cut false drops to 0 of 120.",
-        "Pairs a three-line AGENTS.md provenance policy with a short Python CSV/JSON row-diff script so agents verify data integrity rather than self-reporting."
+        "Pure C++23 + MLIR compiler-first engine (Boom IR) whose v0.2.0 release slims the Vulkan-only libsonicboom.so to 14.5 MiB running on Mesa + portable Vulkan 1.2 shaders (1,094/1,094 op tests passing).",
+        "First-pass greedy Vulkan decode hits 35.2 tok/s for Qwen2.5-7B Q4_K_M on RTX 3050 (8 GB), 10.5 tok/s on ThinkPad Intel Arc MTL, and 6.75 tok/s for Qwen3.6-35B-A3B MoE in 2.2 GiB VRAM.",
+        "On CUDA, speculative decoding reaches 657.3 tok/s on Gemma 4 E4B (1.39x llama.cpp ngram-mod) with 0.0000% Output Decay vs 11.93%; note Vulkan covers LLMs only while the other 6 modalities and QLoRA training stay CUDA-first."
       ]
     },
     {
       "id": "2026-12-27-04",
-      "topic": "Indie Game Dev & Godot",
-      "title": "Godot 4.9 Dev 1 Enables Separate Rendering Thread by Default for New Projects",
-      "url": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
-      "source": "Godot Blog",
-      "published_at": "2026-12-23T18:00:00Z",
+      "topic": "Linux, Systems & Web",
+      "title": "Ratspace 0.4.0: Rethinking the Linux Desktop as a Wayland Terminal Multiplexer",
+      "url": "https://github.com/orhun/ratspace",
+      "source": "Hacker News",
+      "published_at": "2026-12-27T16:10:00Z",
       "read_minutes": 3,
-      "why_you_care": "Kicks off the 4.9 cycle right after Godot 4.8 with 329 fixes, CPU-bound frame wins, and crisp 2D/shader editor quality-of-life upgrades.",
+      "why_you_care": "Rust + Wayland + Ratatui in one ambitious experiment—treats GUI windows like tmux panes on an infinite zoomable canvas with live XKB reload in today's v0.4.0.",
       "bullets": [
-        "Enables the separate rendering thread out of the box for new projects (GH-126034), overlapping rendering with physics and scripts on CPU-bound games.",
-        "Optimizes TileMapLayerEditor (GH-97091), adds one-click material creation from shaders (GH-117613), and brings inline color previews to the GDScript LSP.",
-        "Extends Godot 4.8's dockable editor work by letting you dock Script and Game tabs at the bottom and adding substring highlighting in PopupMenu search."
+        "Built by Ratatui creator Orhun Parmaksız (92.7% Rust, dual MIT/Apache-2.0), launching straight from a TTY as a detach-and-reattach desktop environment rather than an app inside another WM.",
+        "Embeds graphical Wayland apps inside terminal-multiplexer panes on an infinite canvas (\"Space\") alongside composable native Ratatui components—e.g., piping browser screenshots directly into a coding-agent pane.",
+        "Today's v0.4.0 adds keyboard layout config and live reload; HN commenters praised the vision while flagging missing workspace isolation and custom-SDK adoption as key open hurdles."
       ]
     },
     {
       "id": "2026-12-27-05",
-      "topic": "Linux, Systems & Web",
-      "title": "Publishing Git Repositories as Zero-JS Static Sites via Git's Dumb Protocol",
-      "url": "https://alexwlchan.net/2026/static-git/",
-      "source": "Alex Chan",
-      "published_at": "2026-12-26T12:00:00Z",
+      "topic": "Product & Design Craft",
+      "title": "Moonotype: A Typeface That Executes Lua Inside OpenType Ligature Rules",
+      "url": "https://github.com/Cherry/moonotype",
+      "source": "Hacker News",
+      "published_at": "2026-12-27T14:50:00Z",
       "read_minutes": 3,
-      "why_you_care": "Clean, low-maintenance personal engineering: self-host code, READMEs, and CI hooks with Caddy, pygit2, and zero server-side forge software.",
+      "why_you_care": "Unmatched typography-meets-systems craft: type a one-line Lua program in JetBrains Mono and watch the font itself lay out the output—zero JavaScript, zero WebAssembly.",
       "bullets": [
-        "Uses pygit2 to bake READMEs, commit logs, diffs, and HTML5 <details> file trees (searchable via Ctrl+F with zero JavaScript) into static HTML pages.",
-        "Serves bare .git directories directly from Caddy via Git's HTTP dumb protocol so anyone can clone repos without running Gitea or Forgejo.",
-        "Replaces GitHub Actions with local bare-repo post-receive shell hooks that run tests and rebuild the static site in one pipeline."
+        "Compiles a subset of Lua (integers, arrays, recursion, strings) purely into OpenType GSUB/GPOS/GDEF glyph substitution rules inside a 628 KiB WOFF2 font built on JetBrains Mono (SIL OFL 1.1; MIT generator).",
+        "Renders output beneath the line via cursive attachments; demos include FizzBuzz, Snake, a Rust println! calculator, and a 20-ray 3D maze controlled by typing w/a/s/d inside the string.",
+        "Today's v1.6.0 adds a fast tier running FizzBuzz in 0.8 ms (15 fuel) and Collatz in 1.7 ms (19 fuel) in Edge—edging out Rust-in-a-font sibling Ferristype (1.4 ms / 3.1 ms) under HarfBuzz's operation budget."
       ]
     },
     {
       "id": "2026-12-27-06",
-      "topic": "Product & Design Craft",
-      "title": "Tokamak: A CSS-Driven Material and Spring-Motion Proposal for KDE Plasma",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "source": "LibreNews",
-      "published_at": "2026-12-24T12:00:00Z",
+      "topic": "Indie Game Dev & Godot",
+      "title": "Ogre 14.6.5 Ships Production Vulkan and a Responsibility-First AI Patch Policy",
+      "url": "https://gamedev.net/news/8046-ogre-14-survey-results-and-our-llm-policy/",
+      "source": "GameDev.net",
+      "published_at": "2026-12-25T16:00:00Z",
       "read_minutes": 3,
-      "why_you_care": "A masterclass in systems-level UI craft—documenting surface hierarchy, cursor-lit CSS borders, and non-bouncing spring physics across 76 screens.",
+      "why_you_care": "A sharp real-world contrast to Godot and GameMaker's stricter AI rules—plus production Vulkan fixes and headless Python rendering for rapid prototyping.",
       "bullets": [
-        "Defines four functional surfaces—opaque Pastel for readability, layered Frost for overlays, cursor-reactive Glaze for controls, and focus-blurring Veil.",
-        "Extends KDE's CSS-based Union engine with multi-shadow wells and pointer-centered border gradients (border-image-proximity) plus KWin per-window backdrop filters.",
-        "Pairs critically damped, curved-arc spring motion with crisp 1px pixel-grid symbolic icons inspired by Oxygen and Breeze."
+        "Maintainer Pavel Rojtberg's Dec 25 policy for Ogre 14 (separate from Ogre-Next) welcomes AI-assisted PRs with optional disclosure—requiring submitters to understand, verify, answer review, and hold MIT rights.",
+        "Credits focused AI-assisted Vulkan fixes in Ogre 14.6.5 with promoting the backend from beta to production-ready, while explicitly rejecting unreviewed 2,000-line dumps.",
+        "Rather than wrapping the engine behind an MCP server, prioritizes cleaner APIs, clearer errors, and Python bindings—adding 14.6.5 docs to render 3D scenes straight to NumPy arrays on headless Linux."
       ]
     },
     {
       "id": "2026-12-27-07",
       "topic": "Indie Game Dev & Godot",
-      "title": "pixelart.studio Engine: Open-Source Rust & Lua Pixel-Art Harness Over MCP",
-      "url": "https://github.com/LegoFighter/pixelart-studio-engine",
-      "source": "Hacker News",
-      "published_at": "2026-12-25T11:59:00Z",
+      "title": "Steam Holiday Launch Data: Dec 18–31 Games Hit 50 Reviews Far Less Often",
+      "url": "https://gamedev.net/news/8049-steam-games-released-dec-18-to-31-reach-50-reviews-far-less-often-data-2022-to/",
+      "source": "GameDev.net",
+      "published_at": "2026-12-27T05:50:00Z",
       "read_minutes": 2,
-      "why_you_care": "A nimble Unlicense Rust+Lua engine built around MCP—lets your coding agent iterate on pixel sprites and export assets straight to Godot or Aseprite.",
+      "why_you_care": "Clean, reproducible release-window data before you ever pick a Steam launch date—complete with raw CSV and SQL so you can sanity-check the numbers yourself.",
       "bullets": [
-        "Exposes 15 local MCP tools over a sandboxed Lua 5.4 runtime with frame-budget guards, letting any external coding agent drive live previews.",
-        "Includes drawing recipes and sprite pipelines that export cleanly for Godot, Aseprite, Linux, Windows, and WebAssembly.",
-        "Requires no built-in model or account in the desktop app, keeping asset generation modular under The Unlicense."
+        "GamesBerry analyzed 34,696 paid Steam launches from 2022–2024 (review counts pulled Dec 2026); only 17.4% of 1,066 Dec 18–31 releases hit 50 reviews (median 8), vs ~28% on other dates (median 14).",
+        "Early January bounced right back: Jan 1–14 launches reached 50 reviews 27.3% of the time.",
+        "The gap persisted across every price band (35.1% vs 60.6% for $15+ titles, n=77 holiday games), though authors note reviews are a proxy and don't prove holiday timing alone caused the dip."
       ]
     },
     {
       "id": "2026-12-27-08",
       "topic": "AI & Dev Tools",
-      "title": "Why Diff-Only AI Code Review Misses 61% of Real UI Layout Regressions",
-      "url": "https://dev.to/entelligence-ai/ai-code-review-for-ui-changes-and-visual-regression-why-diffs-miss-what-chrome-sees-1d0f",
-      "source": "DEV Community",
-      "published_at": "2026-12-23T12:00:00Z",
+      "title": "Inside a Real Agentic CI Failure: 504 LLM Calls, Zero Outputs, 19.4x Rebuild Overhead",
+      "url": "https://github.github.com/gh-aw/blog/2026-12-25-agent-of-the-day/",
+      "source": "GitHub Agentic Workflows",
+      "published_at": "2026-12-25T12:00:00Z",
       "read_minutes": 3,
-      "why_you_care": "Concrete data on why asking an LLM to review CSS/JSX diffs isn't enough, plus a lightweight headless-Chrome invariant check you can drop into CI.",
+      "why_you_care": "Refreshingly honest telemetry from a scheduled GitHub agent blowing its budget—a concrete reminder of why checkpointing beats bigger turn caps.",
       "bullets": [
-        "An audit of 267 UI bug-fix commits in shadcn-ui/ui found 60.8% of 2026 regressions depended on computed CSS cascade, @property rules, or viewport bounds.",
-        "Probes in Chrome 157 showed one-line specificity bugs stretching an input 3x wider while altering only 0.35% of pixels—passing standard 1–2% screenshot thresholds.",
-        "Recommends running baseline-free DOM geometry assertions (scrollHeight, bounding boxes, occlusion) before strict containerized pixel diffs, and blocking agents from --update-snapshots."
+        "Scheduled gh-aw workflow aw-issue-clustering (claude-haiku-5.5, read-only GitHub proxy) failed three straight runs (Dec 23–25), spending 80 turns and ~2.97M tokens with zero published outputs.",
+        "Dec 24 stopped at 506/500 LLM invocations (31.3 min, 1.44M tokens) and Dec 25 at 504/500 (34.5 min, 1.50M tokens); safe-output gating cleanly skipped publishing partial state.",
+        "Working-set metrics flagged a ~19.4x rebuild factor across 504 calls—meaning most spend went into repeatedly reconstructing context rather than advancing the issue queue."
       ]
     }
   ]
