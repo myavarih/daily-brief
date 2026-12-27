@@ -5,6 +5,34 @@ const store = new Store();
 const contentEl = document.getElementById('app-content');
 const toastRegion = document.getElementById('toast-region');
 const themeMeta = document.getElementById('theme-color-meta');
+const progressBar = document.getElementById('reading-progress');
+const progressFill = document.getElementById('reading-progress-fill');
+
+let lastStreamKey = '';
+let activeStoryIndex = -1;
+
+function prefersReducedMotion() {
+  return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+function updateReadingProgress() {
+  if (!progressBar || !progressFill) return;
+  if (store.state.route !== 'today') {
+    progressBar.classList.remove('is-visible');
+    progressFill.style.transform = 'scaleX(0)';
+    return;
+  }
+  const doc = document.documentElement;
+  const maxScroll = doc.scrollHeight - window.innerHeight;
+  if (maxScroll <= 40) {
+    progressBar.classList.remove('is-visible');
+    progressFill.style.transform = 'scaleX(0)';
+    return;
+  }
+  const ratio = Math.max(0, Math.min(1, window.scrollY / maxScroll));
+  progressBar.classList.add('is-visible');
+  progressFill.style.transform = `scaleX(${ratio.toFixed(4)})`;
+}
 
 function toast(message, kind = 'default') {
   const el = document.createElement('div');
@@ -122,6 +150,18 @@ function render() {
   } else if (state.route === 'config') {
     contentEl.innerHTML = renderConfig(store);
   }
+
+  // Trigger subtle staggered entrance only on view / edition / filter transitions
+  const issue = store.getCurrentIssue();
+  const streamKey = `${state.route}:${issue?.date || ''}:${state.selectedTopic}:${state.unreadOnly}`;
+  if (streamKey !== lastStreamKey) {
+    lastStreamKey = streamKey;
+    activeStoryIndex = -1;
+    const stream = contentEl.querySelector('.story-stream');
+    if (stream) stream.classList.add('is-entering');
+  }
+
+  requestAnimationFrame(updateReadingProgress);
 
   if (activeId === 'saved-search-input') {
     const input = document.getElementById('saved-search-input');
@@ -404,6 +444,54 @@ document.addEventListener('input', (e) => {
 
 window.addEventListener('hashchange', () => {
   store.setRoute(routeFromHash());
+});
+
+// Reading progress hairline on scroll & resize
+let progressRaf = 0;
+function scheduleProgressUpdate() {
+  if (progressRaf) return;
+  progressRaf = requestAnimationFrame(() => {
+    progressRaf = 0;
+    updateReadingProgress();
+  });
+}
+window.addEventListener('scroll', scheduleProgressUpdate, { passive: true });
+window.addEventListener('resize', scheduleProgressUpdate, { passive: true });
+
+// Desktop keyboard ergonomics: `t` toggles theme, `j`/`k` steps between stories
+document.addEventListener('keydown', (e) => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const tag = (e.target?.tagName || '').toUpperCase();
+  if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || e.target?.isContentEditable) {
+    return;
+  }
+
+  if (e.key === 't' || e.key === 'T') {
+    e.preventDefault();
+    store.toggleTheme();
+    toast(store.state.theme === 'light' ? 'Warm Newsprint' : 'Midnight Ink');
+    return;
+  }
+
+  if (e.key === 'j' || e.key === 'k') {
+    if (store.state.route !== 'today' && store.state.route !== 'saved') return;
+    const entries = Array.from(contentEl.querySelectorAll('.story-entry'));
+    if (entries.length === 0) return;
+
+    e.preventDefault();
+    const dir = e.key === 'j' ? 1 : -1;
+    if (activeStoryIndex < 0 || activeStoryIndex >= entries.length) {
+      activeStoryIndex = dir > 0 ? 0 : entries.length - 1;
+    } else {
+      activeStoryIndex = Math.max(0, Math.min(entries.length - 1, activeStoryIndex + dir));
+    }
+
+    entries.forEach((el, idx) => el.classList.toggle('is-kb-focus', idx === activeStoryIndex));
+    entries[activeStoryIndex].scrollIntoView({
+      behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+      block: 'start',
+    });
+  }
 });
 
 // Register subpath-safe service worker

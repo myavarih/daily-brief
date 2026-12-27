@@ -193,6 +193,11 @@ export function renderToday(store) {
     </div>
 
     ${storiesHtml}
+
+    <footer class="edition-colophon">
+      <span class="colophon-edition">End of Edition No. ${String(issueNumber).padStart(3, '0')} · ${allStories.length} ${allStories.length === 1 ? 'story' : 'stories'}</span>
+      <span class="colophon-keys" aria-hidden="true"><kbd>j</kbd> <kbd>k</kbd> stories <span class="meta-dot">·</span> <kbd>t</kbd> theme</span>
+    </footer>
   `;
 }
 
@@ -238,9 +243,10 @@ function renderStoryEntry(store, story, issueDate, index, allowLead) {
     .join('');
 
   return `
-    <article class="story-entry ${isLead ? 'is-lead' : ''} ${isRead ? 'is-read' : ''}" data-story-id="${esc(story.id)}">
+    <article class="story-entry ${isLead ? 'is-lead' : ''} ${isRead ? 'is-read' : ''}" data-story-id="${esc(story.id)}" style="--i: ${index}">
       <div class="story-meta">
-        <span class="story-num">${numLabel}</span>
+        <span class="story-num ${isLead ? 'is-lead-num' : ''}">${numLabel}</span>
+        ${isLead ? '<span class="lead-kicker">Lead Story</span>' : ''}
         <span class="topic-label">${esc(story.topic || 'General')}</span>
         <span class="meta-dot">/</span>
         <span>${esc(story.source || 'Web')}</span>
