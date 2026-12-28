@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T16:54:52Z",
+  "updated_at": "2026-12-28T03:43:00Z",
   "issues": [
+    {
+      "date": "2026-12-28",
+      "title": "Agentic Event Horizons, ARM's Hardware JVM & Zero-JS Git Hosting",
+      "story_count": 8,
+      "total_read_minutes": 32,
+      "is_sample": false
+    },
     {
       "date": "2026-12-27",
       "title": "Laptop-Sized Open Models, 41x Faster C++ & a Font That Runs Lua",
