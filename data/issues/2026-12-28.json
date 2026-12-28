@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-28",
+  "title": "Agentic Event Horizons, ARM's Hardware JVM & Zero-JS Git Hosting",
+  "subtitle": "Eight fresh, deduplicated engineering reads across agentic dev tools, Godot rewrites, Linux filesystems, hardware reverse-engineering, and indie web craft—~32 mins total.",
+  "generated_at": "2026-12-28T03:43:00Z",
+  "is_sample": false,
+  "stories": [
+    {
+      "id": "2026-12-28-01",
+      "topic": "AI & Dev Tools",
+      "title": "Endings and Beginnings: Armin Ronacher on Agentic Engineering's Event Horizon",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "source": "Armin Ronacher (via Simon Willison)",
+      "published_at": "2026-12-27T11:54:00Z",
+      "read_minutes": 5,
+      "why_you_care": "A candid year-end reckoning from the creator of Flask, MiniJinja, and Pi—pinpointing why verification latency (not human typing) is now the bottleneck, and why open-source veterans shouldn't sit out the shift.",
+      "bullets": [
+        "Argues that in January 2026 models seemed to have peaked, yet by December agent workflows flipped the bottleneck from human coding speed to slow minutes-long verification systems—pushing work toward millisecond compile-time verification and ephemeral cloud boxes.",
+        "Highlights agent-native languages and tooling like Blood (1.5 million lines of code written in two months) whose terse compiler output and agent-optimized docs risk shutting out developers who opt out of agents.",
+        "Warns that consensus-driven communities like Rust face painful tension between methodical RFC review and agent speed, while urging open-weight models and public commons engagement instead of leaving rules to two-country labs."
+      ]
+    },
+    {
+      "id": "2026-12-28-02",
+      "topic": "Linux, Systems & Web",
+      "title": "ARMing Java: Reverse-Engineering ARM's Obscure Jazelle Hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "source": "fractalfir (Lobsters / Hacker News)",
+      "published_at": "2026-12-27T20:00:00Z",
+      "read_minutes": 6,
+      "why_you_care": "Pure systems curiosity: the author builds a minimal Rust virtual machine to probe ARM's forgotten hardware Java bytecode engine and uncovers undocumented silicon behavior.",
+      "bullets": [
+        "Hands-on investigation of ARM Jazelle DBX—an early hardware extension designed to execute Java bytecodes directly on the CPU before falling back to software handlers for complex ops.",
+        "Builds a minimal Rust VM harness to execute bytecode streams on real Jazelle-capable hardware and map out exactly which instructions run natively versus trapping to software.",
+        "Experiments reveal that ARM's undocumented c4 coprocessor register enables extra hardware-accelerated bytecodes—including object field loads and stores—beyond what public documentation described."
+      ]
+    },
+    {
+      "id": "2026-12-28-03",
+      "topic": "AI & Dev Tools",
+      "title": "Pi Web v0.25/v0.26 Adds a Local Browser Workspace, Worktrees & Subagent Isolation",
+      "url": "https://github.com/agegr/pi-web",
+      "source": "GitHub (agegr)",
+      "published_at": "2026-12-27T13:40:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Local-first UI for the minimal Pi coding agent—lets you switch Git worktrees, inspect diffs, and run sessions from a browser or Mac/Windows tray app while sharing ~/.pi/agent directly with the CLI.",
+      "bullets": [
+        "Trending on GitHub (~9.5k stars) with v0.25.0 and v0.26.0 shipping Mac/Windows tray apps, Git worktree switching in the sidebar, inline diff/patch views, and `#` cross-session transcript references.",
+        "Tightens local security before startup by rotating Next.js preview secrets in both config files (failing closed if unwritable) and stripping Pi Web's `PI_WEB_PASSWORD` and `PORT` env vars from subagent shells.",
+        "Requires Node 22.19+ via `npx @agegr/pi-web@latest` (or standalone desktop zip/Docker image) and supports web-card extensions like `@agegr/pi-ask-user` while keeping terminal TUI parity."
+      ]
+    },
+    {
+      "id": "2026-12-28-04",
+      "topic": "Indie Game Dev & Godot",
+      "title": "The Long Drive Rebuilds Its Endless Survival Sim in Godot Engine",
+      "url": "https://igamemag.com/the-long-drive-godot-update/",
+      "source": "iGame Magazine / Genesz",
+      "published_at": "2026-12-27T12:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "A rare mid-lifecycle engine migration on a hit Steam indie (3,700+ concurrent players): Genesz rebuilt The Long Drive in Godot on the `new-test` beta branch with streaming chunks and Vulkan support.",
+      "bullets": [
+        "Launched Dec 25 with a Dec 26 follow-up patch on Steam's `new-test` beta branch, moving the 2019 Early Access desert road-trip sim onto Godot Engine for smoother streaming world loads and fewer driving stutters.",
+        "Adds dynamic rain/storms with ground puddles, swimmable lakes and amphibious vehicles, railroad tracks, two-handed object dragging, and LAN/Steam/WebRTC multiplayer with proximity chat.",
+        "The Dec 26 patch introduces automatic hardware-matched graphics presets and a Vulkan renderer option for slower PCs; legacy saves aren't compatible yet while the old branch remains live."
+      ]
+    },
+    {
+      "id": "2026-12-28-05",
+      "topic": "Linux, Systems & Web",
+      "title": "Linux Filesystem Shootout: OpenZFS 2.4.5 vs. Rust-Rewritten Bcachefs 1.40 vs. Linux 7.4",
+      "url": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
+      "source": "Phoronix",
+      "published_at": "2026-12-25T15:28:00Z",
+      "read_minutes": 4,
+      "why_you_care": "Hit Hacker News Dec 27: real NVMe benchmarks comparing Bcachefs 1.40's complete Rust rewrite against OpenZFS 2.4.5 and in-tree Linux 7.4/7.5 filesystems under stock mount options.",
+      "bullets": [
+        "Tested on an AMD Strix Halo Framework Desktop with a 2 TB WD_BLACK SN7100 NVMe SSD across Bcachefs 1.39.7, Bcachefs 1.40.1 (Rust rewrite), OpenZFS 2.4.5, EXT4, F2FS, Btrfs, and XFS.",
+        "Across the geometric mean of all suites, XFS led overall ahead of F2FS and EXT4, while OpenZFS 2.4.5 edged out Btrfs and topped 4K `io_uring` random reads (1 and 16 jobs) and trailed only F2FS in 16-thread SQLite inserts.",
+        "Bcachefs 1.40.1 landed last overall and regressed from C-based Bcachefs 1.39 on most workloads—highlighting the early optimization runway ahead for the Rust port."
+      ]
+    },
+    {
+      "id": "2026-12-28-06",
+      "topic": "AI & Dev Tools",
+      "title": "Evil Martians Study: Static Types Don't Raise Coding Agent Pass Rates",
+      "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/",
+      "source": "InfoQ",
+      "published_at": "2026-12-27T09:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "Empirical numbers over intuition: controlled experiments across SWE-bench, Material UI, and 37signals' Fizzy show external type checkers added 20–28% agent time without catching bugs missed by tests.",
+      "bullets": [
+        "Auditing SWE-bench Multilingual, Multi-SWE-bench, and SWE-PolyBench Verified showed TypeScript trailing plain JavaScript by 2–6 percentage points (tying inside Material UI); adding Anthropic's `typescript-lsp` plugin dropped TS pass rates on 25 tasks from 92% to 77%.",
+        "On four feature tasks in 37signals' Fizzy across GPT-6.1 Sol, GPT-6 Luna, GLM-5.3 Flash, and DeepSeek V4.1 Flash, adding Sorbet/Tapioca or RBS/Steep left solve rates unchanged while consuming 20% and 28% extra agent time.",
+        "Every failed task stemmed from logic or design errors that type systems don't catch—though commenters noted TypeScript's 92% vs. 75% lead without plugins could still reflect implicit model reasoning."
+      ]
+    },
+    {
+      "id": "2026-12-28-07",
+      "topic": "Indie Game Dev & Godot",
+      "title": "Web Audio API From Scratch: Library-Free Procedural SFX & Mixing in JavaScript",
+      "url": "https://gamedev.net/news/8050-web-audio-api-from-scratch-a-complete-javascript-tutorial/",
+      "source": "GameDev.net (Emanuele Feronato)",
+      "published_at": "2026-12-27T11:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Zero-dependency browser game feel: Emanuele Feronato walks through building retro coin/laser synths, effects mixing, and click-free envelopes without pulling in an external audio library.",
+      "bullets": [
+        "Builds a single-page graph from `AudioContext`, one-shot oscillators, gain nodes, and scheduled `AudioParam` ramps—combining synthesized SFX, file playback, and a drum machine in plain JS.",
+        "Prevents audible waveform pops by ramping gain envelopes down to a tiny positive target (rather than cutting abruptly or ramping exponentially to zero).",
+        "Covers practical browser edge cases: unlocking audio on first user gesture, recovering from iOS Safari background interruptions, and respecting the iPhone hardware silent switch."
+      ]
+    },
+    {
+      "id": "2026-12-28-08",
+      "topic": "Product & Design Craft",
+      "title": "Alex Chan: Publishing Personal Git Repos With a Zero-JS Static Site Generator",
+      "url": "https://alexwlchan.net/2026/static-git/",
+      "source": "alexwlchan (via Simon Willison)",
+      "published_at": "2026-12-26T12:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "Thoughtful indie-web and local-first craft: migrating personal repos off GitHub into bespoke, zero-JavaScript HTML pages using semantic `<details>` trees, custom icons, and Git's dumb HTTP protocol.",
+      "bullets": [
+        "Inspired by Stagit, a `pygit2` build script renders READMEs, syntax-highlighted files, tarballs, and a single-page commit log (fast even at 10,000 commits) matching the author's decade-refined site typography and color cards.",
+        "Builds an expandable file tree with hand-drawn icons and zero JavaScript by nesting HTML5 `<details>` elements—meaning browser Cmd+F automatically locates and expands matching paths.",
+        "Serves static files plus `.git` over Caddy using Git's read-only \"dumb protocol\", while local bare repos on a Mac mini run shell test scripts via `post-receive` hooks instead of GitHub Actions."
+      ]
+    }
+  ]
+}
