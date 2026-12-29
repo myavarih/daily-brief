@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-29",
+  "title": "Frank Ocean Returns, Christmas Box Office & Pocket-Sized Fallout",
+  "subtitle": "Entertainment-first edition: eight fresh reads across music, movies, anime, 2027 public domain classics, retro indie craft, Three.js claymation, and a 40C3 Starlink hack—~28 mins total.",
+  "generated_at": "2026-12-29T03:50:00Z",
+  "is_sample": false,
+  "stories": [
+    {
+      "id": "2026-12-29-01",
+      "topic": "Entertainment & Pop Culture",
+      "title": "Frank Ocean Releases First New Song in Five Years, a Six-Minute Holiday Ballad",
+      "url": "https://consequence.net/2026/12/frank-ocean-new-song-my-letter/",
+      "source": "Consequence",
+      "published_at": "2026-12-27T14:10:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Out of nowhere on Sunday morning, Frank Ocean broke a five-year musical silence with an unannounced six-minute Instagram drop featuring actress Taylor Russell.",
+      "bullets": [
+        "Shared exclusively on Ocean's @blonded Instagram account (not yet on Spotify or Apple Music), the untitled six-minute track—dubbed \"My Letter\" by fans—is a raw, hazy acoustic ballad set against the holidays.",
+        "Opens with a spoken-word intro from Taylor Russell (Bones and All, Waves) saying, \"Happy new year, merry Christmas, happy anniversary. Sorry I was late by the way.\"",
+        "Marks his first new release since 2021's \"Come On World, You Can't Go!\" and a full decade since his landmark 2016 studio albums Blonde and Endless."
+      ]
+    },
+    {
+      "id": "2026-12-29-02",
+      "topic": "Entertainment & Pop Culture",
+      "title": "Christmas Box Office: Avengers: Doomsday Tops $1.54B as Dune: Part Three & Werwulf Hold Strong",
+      "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/",
+      "source": "Rotten Tomatoes",
+      "published_at": "2026-12-27T18:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "A fast, juicy snapshot of everything dominating theaters over the holidays—from the \"Dunesday\" double-feature aftermath to Robert Eggers' folk-horror gamble and awards-season sleeper hits.",
+      "bullets": [
+        "The domestic box office crossed $10 billion for the first time since 2019, led by Avengers: Doomsday's $118M second weekend ($637.1M US, $1.54B global—now #15 all-time despite mixed reviews and a 68% drop).",
+        "Dune: Part Three added $39.3M ($348M worldwide) while Jumanji: Open World debuted at #2 with $56M ($114M global) and Robert Eggers' grim Christmas horror Werwulf opened to $20M.",
+        "On the indie/awards front, Jesse Eisenberg's The Debut expanded to $8M across 1,230 theaters, and Luca Guadagnino's Neon pickup Artificial—starring Andrew Garfield as Sam Altman—posted $456K in just five theaters."
+      ]
+    },
+    {
+      "id": "2026-12-29-03",
+      "topic": "Entertainment & Pop Culture",
+      "title": "The 10 Best Anime of 2026: Witch Hat Atelier, Frieren Season 2 & Science Saru's Jaadugar",
+      "url": "https://inbetweendrafts.com/the-10-best-anime-of-2026/",
+      "source": "InBetweenDrafts",
+      "published_at": "2026-12-28T18:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "If you want something genuinely great to queue up over New Year's week, this crisp year-end list spotlights 2026's standout animation, from tactile fantasy to low-key adult slice-of-life.",
+      "bullets": [
+        "BUG FILMS' Witch Hat Atelier takes #1 for treating magic like drawing—ink, tools, and practice—paired with lush, handmade-feeling animation and a sharp central question about who gets to gatekeep knowledge.",
+        "Frieren: Beyond Journey's End Season 2 (#2) and Science Saru's historical survival drama Jaadugar: A Witch in Mongolia (#3) top a slate praised for emotional restraint and striking visual direction.",
+        "Rounds out the list with Jujutsu Kaisen Season 3's MAPPA sakuga highlights, Daemons of the Shadow Realm, Journal with Witch, Smoking Behind the Supermarket With You, and honorable mentions like Cyberpunk: Edgerunners 2."
+      ]
+    },
+    {
+      "id": "2026-12-29-04",
+      "topic": "Entertainment & Pop Culture",
+      "title": "What Enters the Public Domain in 2027: City Lights, Dracula, Frankenstein & Agatha Christie",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "source": "The Public Domain Review",
+      "published_at": "2026-12-28T20:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "In three days on January 1, an iconic wave of classic cinema, monster lore, jazz, and detective fiction becomes completely free to watch, sample, and remix.",
+      "bullets": [
+        "In the US (1931 works), Charlie Chaplin's City Lights, Fritz Lang's M, Tod Browning's Dracula, James Whale's Frankenstein, Cab Calloway's \"Minnie the Moocher,\" and Virginia Woolf's The Waves all enter the public domain.",
+        "In \"life plus 70 years\" countries (UK, EU, Australia), 1956 deaths unlock works by Bertolt Brecht, Jackson Pollock, A. A. Milne, and jazz trumpeter Clifford Brown.",
+        "In \"life plus 50 years\" regions (much of Asia and Africa), 1976 deaths free works by Agatha Christie, Fritz Lang, Man Ray, Max Ernst, and Benjamin Britten—presented in an interactive 31-day countdown."
+      ]
+    },
+    {
+      "id": "2026-12-29-05",
+      "topic": "Indie Game Dev & Godot",
+      "title": "How Modern Indie Games Are Channeling the Original PlayStation Era Without Losing Polish",
+      "url": "https://blog.playstation.com/2026/12/28/how-modern-indie-games-are-channeling-the-original-playstation-era/",
+      "source": "PlayStation.Blog",
+      "published_at": "2026-12-28T17:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "Creators behind hits like Mouthwashing, Crow Country, and A Short Hike explain why crunchy 90s visuals aren't lazy nostalgia—they're a clever design superpower for small teams.",
+      "bullets": [
+        "Crow Country director Adam Vian intentionally gave protagonist Mara no mouth (inspired by Metal Gear Solid's blurry faces) so she never has the wrong expression for a scene, and modeled every asset directly through the in-game pixelated camera.",
+        "Mouthwashing art lead Johanna Kasurinen blended horror dread with bold Crash Bandicoot and Spyro colors so low-poly gaps let players' imaginations fill in the uncanny details.",
+        "A Short Hike's Adam Robinson-Yu fought low-res aliasing with flat color shading and aggressive distance fog, while Queen's Domain and Derelikt devs used PS1 constraints to keep 3.5-year solo/duo scopes manageable."
+      ]
+    },
+    {
+      "id": "2026-12-29-06",
+      "topic": "Indie Game Dev & Godot",
+      "title": "Old cRPGs on a $65 Pocket Flip: Adapting Fallout, Baldur's Gate & Arcanum for a 640×480 Screen",
+      "url": "https://max.engineer/miyoo-flip-crpgs",
+      "source": "Max Chernyak",
+      "published_at": "2026-12-28T19:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "A ridiculously cozy holiday tinkering story: turning a cheap, palm-sized retro clamshell into the ultimate pocket machine for 90s PC RPGs with custom D-pad controls and lid-close autosaves.",
+      "bullets": [
+        "Realized a $65 Miyoo Flip V2.5 (quad-core 1.8 GHz, 1 GB RAM, 4:3 640×480 screen) dwarfs 1990s Pentiums, then built on open-source engine rewrites (Fallout 2 CE, GemRB, Arcanum CE) via PortMaster.",
+        "Replaced tedious mouse-clicking with D-pad walking, contextual action cycling, a full-screen expanding dialogue box for Planescape: Torment, and a custom 640×480 inventory/spell UI for Arcanum.",
+        "Added Wi-Fi live patching from the couch, fixed an impossible Heroes of Might and Magic IV campaign softlock, and wired lid-close sleep saves so Fallout wakes straight back into Shady Sands."
+      ]
+    },
+    {
+      "id": "2026-12-29-07",
+      "topic": "Product & Design Craft",
+      "title": "Claymation with Three.js: Procedural Stop-Motion Plasticine Scenes in 210 KB",
+      "url": "https://github.com/fournarin/claymation",
+      "source": "GitHub (fournarin)",
+      "published_at": "2026-12-28T18:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Pure tactile web craft: draw a creature with your finger on a phone or browser and watch it turn into a bumpy, 12-fps stop-motion clay animation—zero video AI, zero downloaded 3D models.",
+      "bullets": [
+        "Builds every creature and prop in code from signed distance fields (SDFs), blending joints smoothly before adding procedural lumps, thumb dents, waxy specular highlights, and finger marks.",
+        "Animates at an authentic 12 poses per second with subtle surface shifts every frame, lit by a warm studio lamp over a paper backdrop and framed through a macro-style lens.",
+        "Downloads in ~210 KB (Three.js included), runs live and interactive in any browser (respecting reduced-motion settings), and exports scenes to MP4, WebP, GIF, 4K stills, or Blender GLB."
+      ]
+    },
+    {
+      "id": "2026-12-29-08",
+      "topic": "Linux, Systems & Web",
+      "title": "40C3: TU Wien Students Pull Off First Remote Full-Chain Exploit Against the Starlink Dish",
+      "url": "https://cysec.wien/news/2026-12-27_starlink_hack/",
+      "source": "CySec TU Wien (40C3)",
+      "published_at": "2026-12-27T20:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "A real-world hardware hacker thriller from this weekend's Chaos Communication Congress: two Austrian students bought used Starlink dishes, cracked them open, and SpaceX patched their exploit the same day.",
+      "bullets": [
+        "Presented Dec 27 at 40C3 in Hamburg (\"A SpaceX Odyssey\"), bachelor student Georg Felber and master's student Johannes Berndorfer showed the first remote full-chain takeover of a Starlink User Terminal.",
+        "Unlike earlier attacks that required invasive physical tampering on the circuit board, their exploit needed only local-network access to gain full control over the dish.",
+        "Reported privately in March 2026, SpaceX patched the flaw the same day, paid a substantial bug bounty, and flew the pair to Redmond to brief Starlink's engineering team."
+      ]
+    }
+  ]
+}
