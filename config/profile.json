@@ -1,30 +1,36 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T08:00:00Z",
+  "updated_at": "2026-12-29T03:50:00Z",
   "topics": [
     {
-      "id": "ai-dev",
-      "name": "AI & Dev Tools",
+      "id": "entertainment",
+      "name": "Entertainment & Pop Culture",
       "weight": 5,
-      "notes": "Practical engineering, agentic workflows, local LLMs, developer productivity. Skip generic hype and funding announcements."
+      "notes": "Movies, TV, standout music & anime, gaming culture, and fun pop-culture deep dives. Skip celebrity gossip and clickbait."
     },
     {
       "id": "gamedev",
       "name": "Indie Game Dev & Godot",
-      "weight": 4,
-      "notes": "Godot engine updates, 2D/pixel art pipelines, shaders, indie postmortems, game feel."
-    },
-    {
-      "id": "systems-linux",
-      "name": "Linux, Systems & Web",
-      "weight": 4,
-      "notes": "Wayland, Rust/Go/Python tooling, browser platform features, performance engineering."
+      "weight": 3,
+      "notes": "Standout indie game showcases, Godot updates, creative retro/handheld projects, and devlogs with real story. Skip dry low-level API tutorials or minor patch notes."
     },
     {
       "id": "design-craft",
       "name": "Product & Design Craft",
       "weight": 3,
-      "notes": "Thoughtful UI/UX, typography, local-first software, small indie tools."
+      "notes": "Thoughtful UI/UX, creative indie web projects, typography, local-first software, playful creative tools."
+    },
+    {
+      "id": "systems-linux",
+      "name": "Linux, Systems & Web",
+      "weight": 2,
+      "notes": "High-impact security/hardware hacks, creative web experiments, and major platform milestones. Skip dry filesystem benchmarks and obscure hardware archaeology."
+    },
+    {
+      "id": "ai-dev",
+      "name": "AI & Dev Tools",
+      "weight": 1,
+      "notes": "Keep strictly minimal (0-1 story max). Only include truly novel, practical, or entertaining creative angles; skip routine AI tool updates, benchmarks, and essays."
     }
   ],
   "muted_keywords": [
@@ -36,11 +42,13 @@
   ],
   "preferred_sources": [
     "Hacker News",
-    "Lobsters",
+    "The A.V. Club",
+    "Consequence",
+    "Rotten Tomatoes",
+    "PlayStation.Blog",
     "Godot Blog",
-    "Simon Willison",
-    "LWN.net",
-    "Ars Technica"
+    "Ars Technica",
+    "The Public Domain Review"
   ],
   "blocked_sources": [],
   "preferences": {
