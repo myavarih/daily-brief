@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-30",
+  "title": "120,000 MTV Videos, Live European Grids & a 26-Year-Old glibc Bug",
+  "subtitle": "Entertainment-first year-end edition: eight fresh reads across ad-free music TV, Look Back's live-action misstep, 2026's best TV and gaming surprises, photo-still indie horror, Playdate ebooks, live European grid maps, and a 1999 UTF-7 root bug—~29 mins total.",
+  "generated_at": "2026-12-30T03:46:00Z",
+  "is_sample": false,
+  "stories": [
+    {
+      "id": "2026-12-30-01",
+      "topic": "Entertainment & Pop Culture",
+      "title": "MTV Rewind Fan Site Grows to 120,000+ Music Videos Across 120 Ad-Free Channels",
+      "url": "https://consequence.net/2026/12/mtv-rewind-music-video-archive/",
+      "source": "Consequence",
+      "published_at": "2026-12-29T15:55:00Z",
+      "read_minutes": 3,
+      "why_you_care": "A solo developer built the antidote to streaming paralysis: 120 commercial-free channels of MTV history you can flip straight into without picking a single track.",
+      "bullets": [
+        "Quadrupled from 27,293 clips at its January 2026 launch to over 120,000 videos across 120 chronological channels spanning MTV's 1981 debut through the 2020s.",
+        "Packs dedicated archives for Yo! MTV Raps, Headbangers Ball, 120 Minutes, MTV Unplugged, and vintage commercials—and runs free without ads via creator FlexasaurusRex.",
+        "Went viral again ahead of New Year's after musician Johnny Jetson praised its channel-surfing magic right as MTV's linear music channels shut down across the UK, Europe, Brazil, and Australia."
+      ]
+    },
+    {
+      "id": "2026-12-30-02",
+      "topic": "Entertainment & Pop Culture",
+      "title": "Making Look Back Live-Action Is the Most Ironic Way to Make It Worse",
+      "url": "https://www.avclub.com/look-back-live-action-adaptation-hirokazu-koreeda-irony-anime",
+      "source": "The A.V. Club",
+      "published_at": "2026-12-29T16:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "Hirokazu Kore-eda's live-action take on Tatsuki Fujimoto's (Chainsaw Man) beloved anime Look Back proves why some stories only truly breathe in hand-drawn animation.",
+      "bullets": [
+        "While Kore-eda brings genuine warmth and 35mm intimacy to young mangaka rivals Fujino and Kyomoto, stretching Studio Durian's tight 57-minute anime to 100 minutes drains its punch.",
+        "Look Back wasn't just about drawing until your back aches—its rough key-animation sketch lines and paper translucency were the literal proof of the characters' obsession.",
+        "Trading surreal, medium-bending animation for naturalistic acting blunts the finale's time-jumping catharsis, leaving a charming drama that misses the original's existential spark."
+      ]
+    },
+    {
+      "id": "2026-12-30-03",
+      "topic": "Entertainment & Pop Culture",
+      "title": "The 15 Best Gaming Surprises of 2026: From GTA 6 to MGS4's Escape From PS3",
+      "url": "https://kotaku.com/the-15-best-gaming-surprises-in-2026-2001013086",
+      "source": "Kotaku",
+      "published_at": "2026-12-29T23:00:00Z",
+      "read_minutes": 5,
+      "why_you_care": "A refreshing year-end highlight reel of everything that unexpectedly went right in games—from long-awaited blockbusters actually delivering to weird indies and historic preservation wins.",
+      "bullets": [
+        "GTA 6 beat a decade of impossible hype as a monoculture hit centered on Jason and Lucia, while The Game Awards 2026 nailed its pacing and Nintendo's Ocarina of Time remake won over newcomers.",
+        "Major preservation milestones landed: Konami freed Metal Gear Solid 4 from its 18-year PS3 prison onto PC/Switch/PS5/Xbox, and EA unearthed CD-ROMs and music rights for two dozen classics like Wing Commander and Road Rash.",
+        "Indie and labor bright spots stood out too—Queen's Domain and Free Lives' cozy Dressmaker became sleeper darlings, Subnautica 2 survived its Krafton lawsuit, and ~1,900 Blizzard workers signed a union contract."
+      ]
+    },
+    {
+      "id": "2026-12-30-04",
+      "topic": "Entertainment & Pop Culture",
+      "title": "The 10 Best TV Series of 2026: Widow's Bay, The Pitt & Avatar: Seven Havens",
+      "url": "https://inbetweendrafts.com/the-10-best-tv-series-of-2026/",
+      "source": "InBetweenDrafts",
+      "published_at": "2026-12-29T18:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "A crisp New Year's watchlist spotlighting 2026's standout shows—from Parks and Rec vet Katie Dippold's folk-horror comedy to darker Avatar territory and a 30 Rock-style comeback sitcom.",
+      "bullets": [
+        "Apple TV's Widow's Bay takes #1 for blending Parks and Recreation-style ensemble chemistry with folk horror, followed by FX's chaotic Queens comedy Adults Season 2 (#2) and Paramount+'s darker Avatar: Seven Havens (#3).",
+        "Real-time ER drama The Pitt Season 2 (#4), Tracy Morgan and Daniel Radcliffe's 30 Rock successor The Fall and Rise of Reggie Dinkins (#5), and Apple TV's Shrinking Season 3 (#6) anchor the live-action picks.",
+        "Genre standouts round out the top 10: anime-homage My Adventures with Superman Season 3 (#7), Mary Bennet spinoff The Other Bennet Sister (#8), HBO's Dunk and Egg prequel A Knight of the Seven Kingdoms (#9), and Marvel's actor-satire Wonder Man (#10)."
+      ]
+    },
+    {
+      "id": "2026-12-30-05",
+      "topic": "Indie Game Dev & Godot",
+      "title": "A Real Life Party: How a 30-Minute Photo-Still Indie Game Turns Awkward Small Talk Into Horror",
+      "url": "https://kotaku.com/the-scariest-thing-i-played-all-year-isnt-even-a-horror-game-2001014438",
+      "source": "Kotaku (Anton Pätsi)",
+      "published_at": "2026-12-29T16:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "A 99%-rated indie gem built from grainy black-and-white photos, snappy jazz, and rigid 90-degree turns—showing how tight mechanical limits make a housewarming party scarier than monsters.",
+      "bullets": [
+        "Created by Finnish developer Anton Pätsi and friends in New Zealand (99% positive across 321 Steam reviews), the half-hour adventure strands you at a friend's housewarming with three hostile roommates.",
+        "Uses screen-based still-photo navigation with brief FMV bursts—looking away mid-conversation or picking up a wooden figurine triggers immediate, Tim Robinson-style social escalation.",
+        "Mid-way through, the game strips away your controls entirely and swaps perspectives to your late friend stalling on the front steps, trapping you as a helpless onlooker to your own awkward spiral."
+      ]
+    },
+    {
+      "id": "2026-12-30-06",
+      "topic": "Indie Game Dev & Godot",
+      "title": "Nenazhera Reader Turns the Playdate Handheld Into a Crank-Powered Ebook Shelf",
+      "url": "https://devforum.play.date/t/nenazhera-reader-your-own-books-on-cover-shelves-read-by-crank/26796",
+      "source": "Playdate Developer Forum",
+      "published_at": "2026-12-28T21:00:00Z",
+      "read_minutes": 2,
+      "why_you_care": "Pure Playdate homebrew craft: drop DRM-free ebooks straight onto the tiny yellow handheld over USB and flip pages by turning its physical crank.",
+      "bullets": [
+        "Built by Mono Tonic (v1.5.2, free on itch.io until Dec 31 before moving to $1.99), it natively parses EPUB, FB2, MOBI, TXT, Markdown, and HTML on-device with no desktop conversion step.",
+        "Displays four shelves of book covers alongside inline illustrations, footnotes, in-book search, bookmarks, 10 font sizes, and hyphenation across six languages.",
+        "Maps the Playdate's signature crank to smooth text scrolling or one-turn-per-page flipping (with full D-pad support too)."
+      ]
+    },
+    {
+      "id": "2026-12-30-07",
+      "topic": "Product & Design Craft",
+      "title": "380kv.eu: Live Interactive Maps of Europe's Power Grids Built From Open Data",
+      "url": "https://380kv.eu/",
+      "source": "380kv.eu (Hacker News)",
+      "published_at": "2026-12-29T18:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Gorgeous civic data visualization: watch live cross-border electricity flows, wind/solar output, and grid bottlenecks across the Netherlands, Belgium, Luxembourg, Germany, and Britain in real time.",
+      "bullets": [
+        "Built by Remco van Mook and Rick Pijpers (expanding their Dutch 50hertz.nl map alongside Britain's fiftyhertz.uk), the site layers OpenStreetMap transmission lines with live plant generation and border flows.",
+        "Explicitly prefixes estimated solar and onshore wind figures with a '~' tilde so missing grid-operator disclosures remain visible rather than hidden behind smoothed charts.",
+        "Powers an open-data push across seven more European countries marked 'not yet'—making the case that 'the grid is full' is a vague status, not a real-time measurement."
+      ]
+    },
+    {
+      "id": "2026-12-30-08",
+      "topic": "Linux, Systems & Web",
+      "title": "CVE-2026-136270: A 26-Year-Old glibc Bug Gives Local Root Without a Password via UTF-7",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Wakefield",
+      "published_at": "2026-12-29T18:00:00Z",
+      "read_minutes": 5,
+      "why_you_care": "A wild, high-impact Linux security find: a forgotten 1999 environment variable plus a quirky UTF-7 null-byte encoding turned su error messages into a universal local root shell.",
+      "bullets": [
+        "Wakefield researchers found that passing LANGUAGE=de and OUTPUT_CHARSET=UTF-7 to su with an invalid flag triggered a format-string bug inside glibc's fprintf error path—dropping a root shell on Debian, Ubuntu, RHEL, Fedora, Arch, and Amazon Linux before any password prompt.",
+        "Traces back to August 1999 (glibc commit c90a2db6), which checked LANGUAGE in setuid binaries via getenv() but omitted OUTPUT_CHARSET from unsecvars.h's stripped-variable list (UNSECURE_ENVVARS).",
+        "When glibc's September 2000 UTF-7 converter ran on gettext strings, it encoded the trailing null terminator as '+AA', letting attacker-controlled OUTPUT_CHARSET bytes bleed into the format string until upstream glibc patched it."
+      ]
+    }
+  ]
+}
