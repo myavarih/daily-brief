@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-31",
+  "title": "1,700 UK Rave Tapes, Corman's Fantastic Four & Ladybird on Windows",
+  "subtitle": "New Year's Eve edition: eight fresh reads across 90s rave preservation, Rotten Tomatoes' 2026 favorites, CloverWorks' anthology anime, shelved Marvel cult history, reader-picked indies, Sega 32X localization, holiday web shutdowns, and Ladybird on Windows—~27 mins total.",
+  "generated_at": "2026-12-31T03:48:00Z",
+  "is_sample": false,
+  "stories": [
+    {
+      "id": "2026-12-31-01",
+      "topic": "Entertainment & Pop Culture",
+      "title": "1,700+ UK Rave Tapes (1988–1995) Hit the Internet Archive — Plus a Community Radio Player",
+      "url": "https://archive.org/details/rave-tapes-1988-1991",
+      "source": "Internet Archive (via Hacker News)",
+      "published_at": "2026-12-29T18:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "An astonishing time capsule of early acid house, hardcore, and jungle history—1,731 digitized cassette sets across 494 club nights, now with a fan-built live radio stream.",
+      "bullets": [
+        "Organized chronologically across five Internet Archive drops (1988–1991 through 1995), featuring early live sets from Carl Cox, Sasha, Grooverider, Derrick May, LTJ Bukem, 808 State, and The Prodigy.",
+        "Every MP3 ships with clean event/date filenames, full ID3 tags, and embedded flyer artwork sourced from Phatmedia and Rolldabeats forum tracklists.",
+        "After going viral on Hacker News and Reddit this week (395 HN points), listeners spun up ravetapes.party—a one-click browser radio stream to jump straight into random nights."
+      ]
+    },
+    {
+      "id": "2026-12-31-02",
+      "topic": "Entertainment & Pop Culture",
+      "title": "RT Recommends: Rotten Tomatoes Staff Picks for the Best Movies and TV of 2026",
+      "url": "https://editorial.rottentomatoes.com/article/rt-recommends-our-favorite-movies-and-tv-shows-of-2026/",
+      "source": "Rotten Tomatoes",
+      "published_at": "2026-12-30T18:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "A fast, personal New Year's Eve watchlist balancing major theater triumphs with under-the-radar gems you probably missed between big blockbusters.",
+      "bullets": [
+        "Film standouts include the once-shelved live-action/animated underdog Coyote vs. Acme, Andy Weir's practical-effects space thriller Project Hail Mary, and Danny Boyle's 28 Years Later: The Bone Temple.",
+        "Documentary and arthouse picks spotlight Nathan Fielder and Emma Stone's surreal Elizabeth Holmes doc You Can See Everything alongside Lee Chang-dong's class-tension drama Possible Love.",
+        "Smaller-screen favorites range from Pixar's Hoppers and British customs thriller Legends (with Steve Coogan) to Zoe Kazan's moody East of Eden adaptation."
+      ]
+    },
+    {
+      "id": "2026-12-31-03",
+      "topic": "Entertainment & Pop Culture",
+      "title": "Director Atsushi Nishigori on Stitching Three Wild Genres Into CloverWorks' Anime Film GROTESQQQUE",
+      "url": "https://www.animenewsnetwork.com/interview/2026-12-30/director-atsushi-nishigori-on-making-something-truly-grotesqqque/.245286",
+      "source": "Anime News Network",
+      "published_at": "2026-12-30T14:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "The Gurren Lagann character designer and Darling in the Franxx director explains how creative burnout pushed him to build a three-headed Shibuya anthology—streaming now on Netflix.",
+      "bullets": [
+        "Too drained after Darling in the Franxx for another TV series, Nishigori poured years of pent-up sketches into three contrasting shorts unified into one feature-length film.",
+        "Links an alien gag-manga comedy (Aeliens), an ultraviolent gyaru VR battle royale (Yoroshiku Girl), and a post-apocalyptic vampire story (Nocturne: Nuit Grotesque) through outsider girls in Shibuya.",
+        "Leans on clashing tones ('gap strategy') to keep audiences off-balance—and admits he slapped three 'Q's onto the title mostly because the letter looks cute."
+      ]
+    },
+    {
+      "id": "2026-12-31-04",
+      "topic": "Entertainment & Pop Culture",
+      "title": "Cinema's First Doctor Doom Campaigns to Free Roger Corman's Shelved 1994 Fantastic Four",
+      "url": "https://www.avclub.com/joseph-culp-doctor-doom-roger-corman-fantastic-four-disney-plus-marvel",
+      "source": "The A.V. Club",
+      "published_at": "2026-12-30T16:56:00Z",
+      "read_minutes": 3,
+      "why_you_care": "After sneaking into Avengers: Doomsday for a cheeky cameo, 1994 Doom actor Joseph Culp is rallying fans to rescue Marvel's most famous buried cult movie from VHS bootleg purgatory.",
+      "bullets": [
+        "Culp posted photos from Robert Downey Jr.'s Latverian throne alongside a Change.org petition (8,700+ signatures) asking Marvel, Disney, and Constantin Films to officially restore and stream the 1994 film.",
+        "Directed by Oley Sassone on a shoestring budget, Constantin produced the movie purely to keep Fantastic Four film rights—then locked it in a vault before release.",
+        "Bootleg tapes passed around 1990s comic conventions turned the surprisingly earnest low-budget oddity into a decades-long cult favorite."
+      ]
+    },
+    {
+      "id": "2026-12-31-05",
+      "topic": "Indie Game Dev & Godot",
+      "title": "Kotaku Readers' Top Games of 2026 Spotlight Indie Darlings 868-BACK and Endacopia",
+      "url": "https://kotaku.com/games-of-the-year-2026-according-to-kotaku-readers-2001014842",
+      "source": "Kotaku",
+      "published_at": "2026-12-30T18:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "Skip the predictable GOTY consensus—the best discoveries in this year-end reader poll are razor-sharp, weird indie games you can actually finish over a weekend.",
+      "bullets": [
+        "Michael Brough's 868-BACK won passionate reader nods for evolving his tight 6×6 tactical hacking roguelike into a sprawling, risk-reward campaign.",
+        "Andyland's Endacopia stood out for its unsettling mixed-media art and early-PC-edutainment-turned-horror vibe, alongside Grey Alien's creepy Forbidden Solitaire.",
+        "Co-op hangout Big Walk, Jonathan Blow's marathon Sokoban puzzler Order of the Sinking Star, and Queen's Domain rounded out reader favorites behind GTA 6 and Fire Emblem: Fortune's Weave."
+      ]
+    },
+    {
+      "id": "2026-12-31-06",
+      "topic": "Indie Game Dev & Godot",
+      "title": "31 Years Later, Sega 32X's Last Japanese Holdover Sangokushi IV Gets an English Fan Translation",
+      "url": "https://www.timeextension.com/news/2026/12/sega-32x-sangokushi-romance-of-the-three-kingdoms-iv-is-finally-in-english-thanks-to-new-fan-translation",
+      "source": "Time Extension",
+      "published_at": "2026-12-30T11:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Pure retro preservation craft: a solo homebrewer just unlocked the final Japan-only Sega 32X game, making the console's entire library playable in English for the first time.",
+      "bullets": [
+        "While Koei's 1994 strategy RPG Romance of the Three Kingdoms IV was localized on Saturn, PlayStation, SNES, and PC, the 32X edition remained Japanese-only for over three decades.",
+        "Homebrewer Jenovi released a region-free late-beta English patch (hand-built without automated coding) that works on real 32X hardware or emulators with a Japanese ROM.",
+        "Even threw in a brand-new Sound Test mode so retro fans can listen to the 32X soundtrack directly."
+      ]
+    },
+    {
+      "id": "2026-12-31-07",
+      "topic": "Product & Design Craft",
+      "title": "Closed for the Holidays: Tracking 140 Websites That Went Offline Over Cyber Threats",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "source": "Adrian Krebs (Hacker News)",
+      "published_at": "2026-12-30T15:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "A wonderfully odd, crisp little indie web project—like a 'Be Right Back' window sign directory for 140 banks, universities, and governments across 18 countries.",
+      "bullets": [
+        "Catalogs 140 organizations (including 39 universities, 35 government portals, 23 finance firms, and France's National Assembly) restricted or shut down between Dec 2026 and Jan 2027.",
+        "Pairs clean filtering by country, sector, status, and reopening date with archived notice quotes and original screenshots for every entry.",
+        "Backed by an open GitHub dataset so readers can submit holiday 'site closed' notices from their own countries."
+      ]
+    },
+    {
+      "id": "2026-12-31-08",
+      "topic": "Linux, Systems & Web",
+      "title": "Ladybird Alpha Lands on Windows, Completing Its Cross-Platform Desktop Trio",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "Ladybird (Hacker News)",
+      "published_at": "2026-12-30T18:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "A huge milestone for browser diversity: the independent, non-Chromium engine built from scratch now runs natively on Windows, macOS, and Linux.",
+      "bullets": [
+        "Starting with alpha build 2026.53.0 for x64 Windows PCs, Ladybird brings the same clean-room engine to Direct3D rendering and GPU-accelerated video decoding.",
+        "Integrates native Windows spell-checking, media controls, sandboxed web content, and built-in auto-updates—with zero search deals or user monetization.",
+        "Includes one-click broken-site and crash reporting so early adopters can help harden the engine ahead of beta."
+      ]
+    }
+  ]
+}

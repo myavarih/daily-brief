@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-30T03:46:00Z",
+  "updated_at": "2026-12-31T03:48:00Z",
   "issues": [
+    {
+      "date": "2026-12-31",
+      "title": "1,700 UK Rave Tapes, Corman's Fantastic Four & Ladybird on Windows",
+      "story_count": 8,
+      "total_read_minutes": 27,
+      "is_sample": false
+    },
     {
       "date": "2026-12-30",
       "title": "120,000 MTV Videos, Live European Grids & a 26-Year-Old glibc Bug",
