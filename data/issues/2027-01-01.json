@@ -1,0 +1,129 @@
+{
+  "date": "2027-01-01",
+  "title": "Villeneuve on James Bond, 2027 TV Dates & Niri 26.12",
+  "subtitle": "New Year's Day edition: eight fresh reads across Denis Villeneuve's 007 candor, The Who's studio return, Wit Studio's LONA, 2027 TV premieres, Antopolis's horror trap, standout 2026 indies, an SSH-key micro-VM, and Niri 26.12—~28 mins total.",
+  "generated_at": "2027-01-01T03:45:00Z",
+  "is_sample": false,
+  "stories": [
+    {
+      "id": "2027-01-01-01",
+      "topic": "Entertainment & Pop Culture",
+      "title": "Denis Villeneuve Says He's Directing James Bond Purely for Love of the Character",
+      "url": "https://www.avclub.com/denis-villeneuve-loves-bond",
+      "source": "The A.V. Club",
+      "published_at": "2026-12-31T22:47:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Fresh off Dune: Part Three, one of cinema's biggest auteurs admits taking on 007 won't win him awards or prestige—he just grew up loving James Bond and wants to bring him back.",
+      "bullets": [
+        "In a CBS Sunday Morning interview (per Variety), Villeneuve called Bond a lateral career move: 'It's not something that will get me closer to awards or bring me more glory.'",
+        "Unlike his auteur-driven sci-fi epics, he frames 007 as a service job—'When you direct a James Bond, you are at the service of a character'—echoing pre-Skyfall studio craft.",
+        "The A.V. Club notes the refreshing honesty of a 'blank check' director stepping into a tightly controlled franchise purely out of childhood joy."
+      ]
+    },
+    {
+      "id": "2027-01-01-02",
+      "topic": "Entertainment & Pop Culture",
+      "title": "The Who Begin Recording Their 13th Studio Album—With a Metronome Standing In for Drums",
+      "url": "https://consequence.net/2026/12/the-who-new-album/",
+      "source": "Consequence",
+      "published_at": "2026-12-31T03:31:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Pete Townshend just signed a new Vertigo Records deal for spring 2027 and is documenting the band's first studio sessions since 2019 straight from his home studio.",
+      "bullets": [
+        "Sessions kicked off this week on an acoustic track called 'Counting Bodies' with keyboardist Mikey Rowe and Roger Daltrey solo bassist John Hogg delivering a McCartney-style hook.",
+        "Drums are temporarily tracked with a metronome despite Zak Starkey reportedly being back in good graces, while Townshend jokes he's making blues demos for Daltrey to reject.",
+        "Even Townshend's wife Rachel argued streaming killed the album format—yet he says he's 'too old to change my process' ahead of New Orleans Jazz Fest next spring."
+      ]
+    },
+    {
+      "id": "2027-01-01-03",
+      "topic": "Entertainment & Pop Culture",
+      "title": "Wit Studio Streams First Four Minutes of LONA, an Original Sci-Fi Mystery Anime by Akiko Nogi & Posuka Demizu",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
+      "source": "Anime News Network",
+      "published_at": "2027-01-01T03:01:00Z",
+      "read_minutes": 3,
+      "why_you_care": "A killer anime creative team—Wit Studio, SPY×FAMILY Code: White's director, INU-OH's writer, and The Promised Neverland's artist—just dropped the opening four minutes ahead of April's premiere.",
+      "bullets": [
+        "Set in a broken near-future where humanity is attacked by people who should already be dead, LONA (Laboratory of Optics and Neural Analysis) follows researchers reading memories inside corpses' neural circuits.",
+        "Directed by Takashi Katagiri from an original story and script by Akiko Nogi (INU-OH, I Am a Hero) with character designs by Posuka Demizu (The Promised Neverland).",
+        "Premieres in April across 28 Japanese channels and streams internationally on HIDIVE, starring Minako Kotobuki, Anna Nagase, and Junichi Suwabe."
+      ]
+    },
+    {
+      "id": "2027-01-01-04",
+      "topic": "Entertainment & Pop Culture",
+      "title": "2027 TV Premiere Calendar: Blue Eye Samurai, Neuromancer, Ahsoka, The Pitt & Silo Lock In Dates",
+      "url": "https://editorial.rottentomatoes.com/article/tv-premiere-dates-2027/",
+      "source": "Rotten Tomatoes",
+      "published_at": "2026-12-31T18:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "A zero-fluff New Year's Day cheat sheet for your watchlist—January alone brings back Blue Eye Samurai, The Pitt, 3 Body Problem, and Apple TV's Neuromancer.",
+      "bullets": [
+        "January opens stacked: The Pitt Season 3 (Jan 7, HBO Max), 3 Body Problem Season 2 (Jan 14, Netflix), Blue Eye Samurai Season 2 (Jan 19, Netflix), Ahsoka Season 2 (Jan 20, Disney+), and Neuromancer (Jan 22, Apple TV).",
+        "February and March add Invincible Season 5 (Feb 17), A Knight of the Seven Kingdoms Season 2 (Feb 21), and Seth Rogen's The Studio Season 2 (Mar 17).",
+        "Later 2027 locks include Avatar: Seven Havens Season 2 (May 21), Silo Season 4 (Jul 9), plus Fallout S3, The Last of Us S3, and Cyberpunk: Night City Stories on the 2027 slate."
+      ]
+    },
+    {
+      "id": "2027-01-01-05",
+      "topic": "Indie Game Dev & Godot",
+      "title": "Antopolis: How an Indie Ant Colony Sim's Rumored Anti-Piracy Trap Morphs It Into a 7-Act Horror Game",
+      "url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+      "source": "Kotaku",
+      "published_at": "2026-12-31T19:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Instead of crashing or nagging, Emily Horton's cozy Steam ant sim allegedly turns pirated copies into an elaborate, multi-ending creepypasta campaign—complete with a developer ARG twist.",
+      "bullets": [
+        "Players on r/PiratedGames flagged a distorted Amélie/FitGirl title screen leading into a 7-act, 3-ending horror campaign with headless ants, warping audio, and a separate persistent save file.",
+        "Midway through, an unseen force issues orders to your ants before scouts uncover a rival colony shaped identically to an earlier snapshot of your own nest.",
+        "Co-dev BobOfCows leaned into the mystery on Steam—claiming leftover artwork came from an unpublished high-school prototype—right ahead of a major Jan 7 update."
+      ]
+    },
+    {
+      "id": "2027-01-01-06",
+      "topic": "Indie Game Dev & Godot",
+      "title": "Why Indie Experiments Like Titanium Court, Esoteric Ebb & Cairn Stole 2026 From Blockbusters",
+      "url": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
+      "source": "Game Developer",
+      "published_at": "2026-12-31T18:00:00Z",
+      "read_minutes": 5,
+      "why_you_care": "A sharp designer's-eye breakdown of how tiny teams bent familiar genres—Match-3, isometric RPGs, and climbing sims—into the most inventive mechanical storytelling of the year.",
+      "bullets": [
+        "IGF Seumas McNally Grand Prize winner Titanium Court (AP Thomson) turns Match-3 puzzles into a modern-dress Shakespearean fae theater where godlike player power produces tiny-pixel tragedy.",
+        "Christoffer Bodegård's Esoteric Ebb trades Disco Elysium's cynicism for a goofy, 'golden retriever' murder mystery whose systems make failure genuinely fun.",
+        "The Game Bakers turned Haven's proceeds into Cairn ('vertical Death Stranding'), pairing an abrasive, self-destructive climber with agonizingly physical mountain ascent."
+      ]
+    },
+    {
+      "id": "2027-01-01-07",
+      "topic": "Product & Design Craft",
+      "title": "Computer, Please: A Tiny Alpine Linux VM in Cloudflare Durable Objects Unlocked by Your SSH Key",
+      "url": "https://computerplease.dev",
+      "source": "Steve Faulkner (Hacker News)",
+      "published_at": "2026-12-30T20:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Delightfully tactile indie web craft: no account, no password—just run `ssh ssh.computerplease.dev` and your SSH fingerprint becomes a persistent 14-day micro-computer.",
+      "bullets": [
+        "Pairs a charming beige pixel-art CRT interface (complete with a brass key graphic) with an instant `ssh ssh.computerplease.dev` onboarding flow where any username works.",
+        "Under the hood, unkernel runs Linux compiled to WebAssembly inside a Cloudflare Durable Object with kwemu emulating aarch64 and SQLite backing your disk.",
+        "Built by Steve Faulkner (creator of The Postgres Vending Machine) as an open-source playground; machines stay alive for 14 idle days before wiping."
+      ]
+    },
+    {
+      "id": "2027-01-01-08",
+      "topic": "Linux, Systems & Web",
+      "title": "Niri 26.12 Ships Press/Release Keybinds, Global Shortcuts & Fullscreen-Only VRR for Wayland",
+      "url": "https://github.com/niri-wm/niri/releases",
+      "source": "GitHub (niri-wm / Hacker News)",
+      "published_at": "2026-12-29T18:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "The popular Rust scrollable-tiling Wayland compositor lands a thoughtful holiday release solving stuck push-to-talk keys, multi-language keybinds, and native screen capture.",
+      "bullets": [
+        "Adds `press {}` and `release {}` bind blocks plus generic modifiers (`Super`, `Alt+Shift`), ensuring push-to-talk actions always fire on release and single-tap `Super` opens Overview without breaking combos.",
+        "Reworks non-US keybind matching across German, Czech, LATAM, Greek, and Arabic layouts—checking typed symbols first, unshifted keys second, and physical-key ASCII fallbacks last.",
+        "Implements the Global Shortcuts portal and `xx-hotkey-v1`, replaces `wlr-screencopy` with `ext-image-copy-capture`, animates cross-workspace window moves, and fixes video-RAM DMA-BUF leaks."
+      ]
+    }
+  ]
+}
