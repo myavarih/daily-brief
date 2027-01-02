@@ -1,6 +1,13 @@
 {
-  "updated_at": "2027-01-01T03:45:00Z",
+  "updated_at": "2027-01-02T03:48:00Z",
   "issues": [
+    {
+      "date": "2027-01-02",
+      "title": "2027 Movie Slate, The Smile's Next Album & Monkey Island on GBA",
+      "story_count": 8,
+      "total_read_minutes": 28,
+      "is_sample": false
+    },
     {
       "date": "2027-01-01",
       "title": "Villeneuve on James Bond, 2027 TV Dates & Niri 26.12",
