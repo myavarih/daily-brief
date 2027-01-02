@@ -1,0 +1,129 @@
+{
+  "date": "2027-01-02",
+  "title": "2027 Movie Slate, The Smile's Next Album & Monkey Island on GBA",
+  "subtitle": "Saturday edition: eight fresh reads across 2027's biggest films, Jonny Greenwood & The Smile, werewolf screen acting, early-2027 PS5 picks, Monkey Island on GBA, January's indie sims, interactive Abelian sandpiles, and a #1 HN Vim flaw—~28 mins total.",
+  "generated_at": "2027-01-02T03:48:00Z",
+  "is_sample": false,
+  "stories": [
+    {
+      "id": "2027-01-02-01",
+      "topic": "Entertainment & Pop Culture",
+      "title": "The Most Anticipated Movies of 2027: Narnia, Legend of Zelda, Beyond the Spider-Verse & Tomorrow and Tomorrow and Tomorrow",
+      "url": "https://editorial.rottentomatoes.com/article/the-most-anticipated-movies-of-2027/",
+      "source": "Rotten Tomatoes",
+      "published_at": "2026-12-31T18:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "Your year-ahead theater calendar in one crisp scan—from Greta Gerwig's Narnia prequel and live-action Zelda to Pixar's Venice cat caper and an indie-gamedev novel adaptation.",
+      "bullets": [
+        "Spring brings big swings: Greta Gerwig's Narnia: The Magician's Nephew (Feb 12, with Meryl Streep as Aslan), Pixar/Enrico Casarosa's Venice caper Gatto (Mar 5), Mike Flanagan's The Exorcist: Martyrs (Mar 12), and Wes Ball's live-action The Legend of Zelda (Apr 30).",
+        "Summer and fall stack nostalgia with sci-fi: Spider-Man: Beyond the Spider-Verse (Jun 18), James Gunn's Man of Tomorrow (Jul 9, with Brainiac), J.J. Abrams's The Great Beyond (Oct 1), and Brendan Fraser & Rachel Weisz returning in The Mummy: Book of the Dead (Oct 15).",
+        "Wildcard highlights include Andrew Niccol's Lords of War sequel (Jan 22, Nicolas Cage & Bill Skarsgård), Siân Heder's adaptation of Tomorrow and Tomorrow and Tomorrow (Nov 12), and Taika Waititi as Willy Wonka in Charlie vs the Chocolate Factory (Nov 5)."
+      ]
+    },
+    {
+      "id": "2027-01-02-02",
+      "topic": "Entertainment & Pop Culture",
+      "title": "Jonny Greenwood Says The Smile Are Working on a New Album",
+      "url": "https://stereogum.com/2688324/the-smile-are-working-on-a-new-album/news/",
+      "source": "Stereogum",
+      "published_at": "2027-01-01T18:52:00Z",
+      "read_minutes": 3,
+      "why_you_care": "While Radiohead fans wait on studio news, Jonny Greenwood confirms his tight, stripped-down trio with Thom Yorke and Tom Skinner is actively cooking up a follow-up to 2024's Cutouts.",
+      "bullets": [
+        "In a new Le Monde interview, Greenwood revealed he is writing for the Fibonacci Quartet alongside recording a fourth album with The Smile—praising trio chemistry where 'the moment someone stops, you hear it.'",
+        "Signals that despite Radiohead's 2025 stage return and occasional live dates, a follow-up to 2016's A Moon Shaped Pool isn't on the immediate docket.",
+        "Caps a prolific stretch for Greenwood following his Oscar-nominated One Battle After Another score and Ranjha with Shye Ben Tzur and the Rajasthan Express, while a Thom Yorke solo LP also remains in the works."
+      ]
+    },
+    {
+      "id": "2027-01-02-03",
+      "topic": "Entertainment & Pop Culture",
+      "title": "Long Before Werwulf, Screen Actors Got Feral to Bring Wolfmen to Life",
+      "url": "https://www.avclub.com/werewolf-acting-film-werwulf-teen-wolf-ginger-snaps-the-wolf-man-lon-chaney",
+      "source": "The A.V. Club",
+      "published_at": "2026-12-31T15:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "A sharp pop-culture deep dive tracing how physical acting—from Lon Chaney Jr.'s jaw-jutting 1941 posture to Robert Eggers' grim new Werwulf—makes movie monsters feel genuinely unhinged.",
+      "bullets": [
+        "Traces how Lon Chaney Jr. in 1941's The Wolf Man overcame limited makeup tech by walking on tiptoes and jutting his jaw forward to turn a gentleman into a tragic, involuntary predator.",
+        "Spotlights David Naughton's agonizing, bone-snapping transformation and survivor guilt in An American Werewolf in London alongside Teen Wolf's jock-puberty metaphor and Ginger Snaps' deadpan Daria-coded horror.",
+        "Frames Aaron Taylor-Johnson's convulsing, repulsive turn in Robert Eggers' Werwulf as a deliberate return to earthy dread—shedding decades of relatable teen-werewolf sympathy."
+      ]
+    },
+    {
+      "id": "2027-01-02-04",
+      "topic": "Entertainment & Pop Culture",
+      "title": "14 Most-Wanted PS5 Games of Early 2027: Stranger Than Heaven, Exodus, Tomb Raider & God of War Laufey",
+      "url": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+      "source": "PlayStation.Blog",
+      "published_at": "2027-01-01T16:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "A fast Q1–Q2 console wishlist packed with ambitious swings—from Yakuza studio's 50-year music-producer brawler to former Mass Effect writers tackling relativistic time dilation.",
+      "bullets": [
+        "January kicks off with RGG Studio's Stranger Than Heaven (Jan 15, dual-shoulder-button combat across five eras), Forza Horizon 6 in Japan (Jan 26), and Firesprites' ghost-hunter sequel Until Dawn 2 (Jan 28).",
+        "February and March bring 4A Games' Metro 2039 (Feb 4, co-written with Dmitry Glukhovsky), ground-up PS1 remake Tomb Raider: Legacy of Atlantis (Feb 12), Persona 4 Revival (Feb 18), and Team Ninja's Wo Long 2 (Mar 4).",
+        "Spring headliners include Spyro: A Realm Beyond (Apr 2), Drew Karpyshyn's time-dilation sci-fi RPG Exodus (Apr 7), Final Fantasy VII Revelation (Apr 8), and Santa Monica Studio's God of War Laufey (May 20)."
+      ]
+    },
+    {
+      "id": "2027-01-02-05",
+      "topic": "Indie Game Dev & Godot",
+      "title": "mi1gba: Running The Secret of Monkey Island From Start to Finish on a Real Game Boy Advance",
+      "url": "https://github.com/iamjackg/mi1gba",
+      "source": "Jack Gaino (Hacker News)",
+      "published_at": "2027-01-01T20:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Pure GBA homebrew delight: a custom SCUMM interpreter that plays Monkey Island 1 start-to-finish on real handheld hardware—complete with voice acting, D-pad controls, and Broken Sword-style hotspots.",
+      "bullets": [
+        "Replaces awkward cursor dragging with direct D-pad Guybrush movement, L/R hotspot cycling, and trimmed context-aware verbs—while packing 2.5 hours of Special Edition speech onto a 32 MB cart via Opus SILK or ulc-codec.",
+        "Builds a custom ROM straight from your own Steam/GOG Special Edition, DOS CD, or Ultimate Talkie files, adding MIDI audio support, 9 thumbnail save slots, and instant English/Italian switching.",
+        "Jack Gaino candidly documents vibe-coding the 12K-line C++/Python/Assembly interpreter in two days with Claude Opus 5.6 while steering UX, playtesting, and automated full-game walkthrough verification."
+      ]
+    },
+    {
+      "id": "2027-01-02-06",
+      "topic": "Indie Game Dev & Godot",
+      "title": "January's Indie Sim Wave: Witchbrook, Redwall-Style Hawthorn & Prophecy Sim Oh Apollo!",
+      "url": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+      "source": "PC Gamer",
+      "published_at": "2027-01-01T16:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "Beyond endless 'tidy-up' clones, January's indie sim calendar brings playable demos for offbeat ideas—running a prophecy temple, surviving a cat office, and restoring sunken ships.",
+      "bullets": [
+        "Chucklefish's long-awaited magical school life sim Witchbrook (Jan 28) leads SteamDB's January wishlists alongside NEARstudios' woodland creature village Hawthorn (Jan 21, with a demo).",
+        "Standout weird-indie concepts with demos include Oh Apollo! (Jan 25, prophecy simulation), Cat Secretary (Jan 20, cat disaster sim), Seaside Wash (Jan 21, ship restoration), and Lenin Street Geek Shop (Jan 22).",
+        "PC Gamer's Lauren Morton flags 2027's 'cozy gold rush' paradox—major studios like Wizards of the Coast (D&D: Long Rest Tavern) jumping in while smaller devs try to stand out past copycat organizers."
+      ]
+    },
+    {
+      "id": "2027-01-02-07",
+      "topic": "Product & Design Craft",
+      "title": "Abelian Sandpiles: An Interactive Visual Playground for Finite-Grid Group Theory",
+      "url": "https://philipweiss.net/blog/abelian-sandpiles/",
+      "source": "Philip Weiss (Hacker News)",
+      "published_at": "2026-12-28T18:00:00Z",
+      "read_minutes": 4,
+      "why_you_care": "Tactile, zero-fluff interactive web craft: drop 100,000 grains of sand onto a 255×255 grid, rotate 3D matrices with arrow keys, and watch surreal fractal 'zeros' emerge from simple toppling rules.",
+      "bullets": [
+        "Explains the abelian sandpile group visually from a tiny 2×2 board (192 recurrent states out of 256) up to a 255×255 grid whose group size stretches to 32,997 digits.",
+        "Lets you interactively add and subtract sandpiles, step through individual toppling avalanches, and test why the group's 'zero' identity on a 255×255 square requires 149,688 grains arranged in an intricate fractal.",
+        "Closes with a playable 3D-viewable gallery of sandpile identities shaped across disks, diamonds, crosses, octagons, rings, and multi-hole boards."
+      ]
+    },
+    {
+      "id": "2027-01-02-08",
+      "topic": "Linux, Systems & Web",
+      "title": "Vim Flaw CVE-2026-160591 Runs Shell Commands Just by Opening a File—Even With modelinestrict",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "source": "GitHub Security Advisory (Hacker News)",
+      "published_at": "2026-12-28T18:00:00Z",
+      "read_minutes": 3,
+      "why_you_care": "#1 on Hacker News today: a High-severity (CVSS 8.5) terminal Vim bug lets any innocent-looking README or tags file execute arbitrary commands the moment you open it.",
+      "bullets": [
+        "While Vim's `modelinestrict` whitelist blocks dangerous options, its check skipped negative option indices—letting crafted modelines or sandboxed `tags` files set terminal key codes (`t_xx`).",
+        "When a Unix terminal automatically replies to Vim's startup cursor-position query (or focus-reporting events), Vim interprets the remapped bytes as keystrokes that run shell commands without a single keypress.",
+        "Fixed in Vim 9.2.1608 (part of a 6-CVE patch batch through 9.2.1611); GUI Vim is unaffected, while terminal users on Linux and macOS should update immediately since disabling `modeline` alone doesn't block `tags` files."
+      ]
+    }
+  ]
+}
